@@ -1,0 +1,48 @@
+{
+  "updated_at": "2026-12-29 22:03 UTC",
+  "total_scanned": 25,
+  "matched": 2,
+  "stocks": [
+    {
+      "symbol": "IOC",
+      "yahoo_symbol": "IOC.NS",
+      "price": 147.0,
+      "mcap_cr": null,
+      "correction_pct": -20.52,
+      "sma20": 138.97,
+      "sma50": 143.62,
+      "sma100": 140.19,
+      "sma200": 128.37,
+      "sma_spread_pct": 11.88,
+      "dist_200_pct": 14.52,
+      "pe": 4.2,
+      "roe_pct": 22.6,
+      "debt_eq": 0.58,
+      "score": 60,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Weekly Breakout"
+      ]
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "yahoo_symbol": "ASHOKLEY.NS",
+      "price": 134.25,
+      "mcap_cr": null,
+      "correction_pct": -36.23,
+      "sma20": 155.47,
+      "sma50": 163.1,
+      "sma100": 144.48,
+      "sma200": 116.91,
+      "sma_spread_pct": 39.51,
+      "dist_200_pct": 14.83,
+      "pe": 22.2,
+      "roe_pct": 22.6,
+      "debt_eq": 3.77,
+      "score": 5,
+      "flag": "GENUINE_WATCH",
+      "reasons": []
+    }
+  ]
+}
