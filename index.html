@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMA Bundle Radar</title>
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #121821;
+      --border: #233042;
+      --text: #e6edf3;
+      --muted: #8b9bb4;
+      --green: #16c784;
+      --green-bg: rgba(22, 199, 132, 0.14);
+      --red: #ea3943;
+      --red-bg: rgba(234, 57, 67, 0.14);
+      --blue: #3b82f6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 14px; max-width: 1100px; margin: auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+    h1 { font-size: 1.35rem; letter-spacing: 0.3px; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; }
+    .stat .val { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    input, select {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 8px 10px; font-size: 0.9rem; outline: none;
+    }
+    input { flex: 1; min-width: 180px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .sym { font-size: 1.15rem; font-weight: 700; }
+    .badge { font-size: 0.72rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
+    .genuine { color: var(--green); background: var(--green-bg); border: 1px solid var(--green); }
+    .trap { color: var(--red); background: var(--red-bg); border: 1px solid var(--red); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: 0.86rem; margin-bottom: 8px; }
+    .lbl { color: var(--muted); }
+    .green-txt { color: var(--green); font-weight: 600; }
+    .red-txt { color: var(--red); font-weight: 600; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .tag { font-size: 0.75rem; background: #1a2433; border: 1px solid var(--border); padding: 3px 7px; border-radius: 6px; color: #cbd5e1; }
+    .score-bar { height: 6px; background: #1e293b; border-radius: 99px; overflow: hidden; margin-bottom: 10px; }
+    .score-fill { height: 100%; background: var(--green); }
+    .btn {
+      display: inline-block; width: 100%; text-align: center; text-decoration: none;
+      background: #1d2838; color: var(--text); border: 1px solid var(--border);
+      padding: 8px; border-radius: 8px; font-size: 0.85rem; font-weight: 600;
+    }
+    .btn:hover { background: #26354a; }
+    .empty { text-align: center; color: var(--muted); padding: 30px; grid-column: 1 / -1; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>SMA Bundle Radar (Weekly)</h1>
+      <div class="meta" id="updated">डेटा लोड होत आहे...</div>
+    </div>
+    <div class="meta">₹80–₹1,000 | MCap ₹2k–20k Cr</div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><div class="lbl">Scanned</div><div class="val" id="sTotal">-</div></div>
+    <div class="stat"><div class="lbl">Matched</div><div class="val green-txt" id="sMatch">-</div></div>
+    <div class="stat"><div class="lbl">Trap Risk</div><div class="val red-txt" id="sTrap">-</div></div>
+  </div>
+
+  <div class="controls">
+    <input id="search" type="text" placeholder="Stock शोधा (उदा. TATAPOWER)..." />
+    <select id="flagFilter">
+      <option value="ALL">सर्व Flags</option>
+      <option value="GENUINE_WATCH">Genuine Watch</option>
+      <option value="TRAP_RISK">Trap Risk</option>
+    </select>
+  </div>
+
+  <div class="grid" id="list"></div>
+
+  <script>
+    let allStocks = [];
+
+    function render() {
+      const q = document.getElementById("search").value.trim().toUpperCase();
+      const fl = document.getElementById("flagFilter").value;
+      const list = document.getElementById("list");
+
+      const filtered = allStocks.filter(s => {
+        const matchQ = !q || s.symbol.includes(q);
+        const matchF = fl === "ALL" || s.flag === fl;
+        return matchQ && matchF;
+      });
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="empty">सध्या कोणताही stock filter मध्ये बसला नाही.</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(s => {
+        const isTrap = s.flag === "TRAP_RISK";
+        const badgeCls = isTrap ? "trap" : "genuine";
+        const badgeTxt = isTrap ? "TRAP RISK" : "GENUINE WATCH";
+        const distCls = s.dist_200_pct >= 0 ? "green-txt" : "red-txt";
+        const tags = (s.reasons || []).map(r => `<span class="tag">${r}</span>`).join("");
+        const tvUrl = `https://www.tradingview.com/chart/?symbol=NSE:${s.symbol}`;
+        const pct = Math.min(100, Math.max(5, s.score));
+
+        return `
+          <div class="card">
+            <div class="top">
+              <div class="sym">${s.symbol}</div>
+              <span class="badge ${badgeCls}">${badgeTxt}</span>
+            </div>
+            <div class="row">
+              <div><span class="lbl">Price:</span> <strong>₹${s.price}</strong></div>
+              <div><span class="lbl">MCap:</span> <strong>${s.mcap_cr ? "₹" + s.mcap_cr + " Cr" : "-"}</strong></div>
+              <div><span class="lbl">3Y Corr:</span> <span class="red-txt">${s.correction_pct}%</span></div>
+              <div><span class="lbl">SMA Spread:</span> <strong>${s.sma_spread_pct}%</strong></div>
+              <div><span class="lbl">200 SMA:</span> <span class="${distCls}">${s.dist_200_pct}%</span></div>
+              <div><span class="lbl">Score:</span> <strong class="green-txt">${s.score}/100</strong></div>
+              <div><span class="lbl">P/E:</span> ${s.pe ?? "-"}</div>
+              <div><span class="lbl">ROE / D:E:</span> ${s.roe_pct ? s.roe_pct + "%" : "-"} / ${s.debt_eq ?? "-"}</div>
+            </div>
+            <div class="score-bar"><div class="score-fill" style="width:${pct}%"></div></div>
+            <div class="tags">${tags || '<span class="tag">Base Setup</span>'}</div>
+            <a class="btn" href="${tvUrl}" target="_blank" rel="noopener">TradingView Chart उघडा ↗</a>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function load() {
+      try {
+        const res = await fetch("data.json?t=" + Date.now());
+        if (!res.ok) throw new Error("data.json सापडली नाही");
+        const data = await res.json();
+        allStocks = data.stocks || [];
+        document.getElementById("updated").textContent = "Last Updated: " + (data.updated_at || "-");
+        document.getElementById("sTotal").textContent = data.total_scanned ?? 0;
+        document.getElementById("sMatch").textContent = data.matched ?? allStocks.length;
+        document.getElementById("sTrap").textContent = allStocks.filter(x => x.flag === "TRAP_RISK").length;
+        render();
+      } catch (e) {
+        document.getElementById("updated").textContent = "आधी Actions मधून scanner run कर.";
+        document.getElementById("list").innerHTML = `<div class="empty">${e.message}</div>`;
+      }
+    }
+
+    document.getElementById("search").addEventListener("input", render);
+    document.getElementById("flagFilter").addEventListener("change", render);
+    load();
+  </script>
+</body>
+</html>
