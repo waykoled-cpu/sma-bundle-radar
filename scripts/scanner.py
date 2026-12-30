@@ -2,6 +2,7 @@ import csv
 import io
 import json
 import os
+import time
 from datetime import datetime, timezone
 import pandas as pd
 import requests
@@ -38,8 +39,7 @@ def fetch_all_nse_symbols():
         )
         if series_col:
             df = df[df[series_col].astype(str).str.strip() == "EQ"]
-        symbols = [f"{str(s).strip()}.NS" for s in df[sym_col].dropna().unique()]
-        symbols = sorted(set(symbols))
+        symbols = sorted({f"{str(s).strip()}.NS" for s in df[sym_col].dropna().unique()})
         return symbols if symbols else load_fallback_symbols()
     except Exception as e:
         print(f"NSE fetch failed, using fallback: {e}")
@@ -90,7 +90,7 @@ def scan_batch_weekly(symbols, batch_size=100):
                 if len(batch) == 1:
                     df = data
                 else:
-                    if sym not in data.columns.get_level_values(0):
+                    if not hasattr(data, "columns") or sym not in data.columns.get_level_values(0):
                         continue
                     df = data[sym]
                 if df is None or df.empty:
@@ -207,6 +207,7 @@ def enrich_fundamentals(candidates, limit=80):
             item["score"] = score
         except Exception:
             pass
+        time.sleep(0.15)
 
         reason = build_reason(
             item["price"],
