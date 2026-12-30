@@ -2,7 +2,7 @@ name: SMA Bundle Weekly Scanner
 
 on:
   schedule:
-    - cron: "30 12 * * 1-5" # सोम ते शुक्र संध्याकाळी ~6:00 PM IST
+    - cron: "30 12 * * 1-5" # सोम ते शुक्र ~6:00 PM IST
   workflow_dispatch:
 
 permissions:
