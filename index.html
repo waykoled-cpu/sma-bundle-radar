@@ -30,6 +30,10 @@
       border-radius: 8px; padding: 8px 10px; font-size: 0.9rem; outline: none;
     }
     input { flex: 1; min-width: 180px; }
+    .copy-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-bottom: 14px; }
+    .copy-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .copy-btn { background: var(--green); color: #0b0f14; border: none; border-radius: 6px; padding: 6px 12px; font-weight: 700; cursor: pointer; font-size: 0.82rem; }
+    textarea { width: 100%; height: 110px; background: #0f151e; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px; font-size: 0.85rem; resize: vertical; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
     .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
     .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
@@ -70,12 +74,20 @@
   </div>
 
   <div class="controls">
-    <input id="search" type="text" placeholder="Stock शोधा (उदा. TATAPOWER)..." />
+    <input id="search" type="text" placeholder="Stock शोधा (उदा. IOC)..." />
     <select id="flagFilter">
       <option value="ALL">सर्व Flags</option>
       <option value="GENUINE_WATCH">Genuine Watch</option>
       <option value="TRAP_RISK">Trap Risk</option>
     </select>
+  </div>
+
+  <div class="copy-box">
+    <div class="copy-head">
+      <strong style="font-size:0.9rem;">Copy-Paste Symbols List (एकाखाली एक)</strong>
+      <button class="copy-btn" id="copyBtn" type="button">Copy All</button>
+    </div>
+    <textarea id="symbolBox" readonly placeholder="Symbols येथे दिसतील..."></textarea>
   </div>
 
   <div class="grid" id="list"></div>
@@ -87,12 +99,15 @@
       const q = document.getElementById("search").value.trim().toUpperCase();
       const fl = document.getElementById("flagFilter").value;
       const list = document.getElementById("list");
+      const box = document.getElementById("symbolBox");
 
       const filtered = allStocks.filter(s => {
         const matchQ = !q || (s.symbol || "").toUpperCase().includes(q);
         const matchF = fl === "ALL" || s.flag === fl;
         return matchQ && matchF;
       });
+
+      box.value = filtered.map(s => "NSE:" + s.symbol).join("\n");
 
       if (!filtered.length) {
         list.innerHTML = `<div class="empty">सध्या कोणताही stock filter मध्ये बसला नाही.</div>`;
@@ -153,6 +168,14 @@
 
     document.getElementById("search").addEventListener("input", render);
     document.getElementById("flagFilter").addEventListener("change", render);
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      const box = document.getElementById("symbolBox");
+      box.select();
+      try { await navigator.clipboard.writeText(box.value); } catch (_) { document.execCommand("copy"); }
+      const btn = document.getElementById("copyBtn");
+      btn.textContent = "Copied!";
+      setTimeout(() => (btn.textContent = "Copy All"), 1500);
+    });
     load();
   </script>
 </body>
