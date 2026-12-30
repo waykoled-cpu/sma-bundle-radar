@@ -21,15 +21,18 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install yfinance pandas requests
+        run: pip install yfinance pandas requests pillow
+
+      - name: Generate app icons
+        run: python scripts/make_icon.py
 
       - name: Run scanner
         run: python scripts/scanner.py
 
-      - name: Commit data.json
+      - name: Commit data & icons
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json
-          git diff --cached --quiet || git commit -m "Update SMA Bundle scan data"
+          git add data.json icon-192.png icon-512.png apple-touch-icon.png
+          git diff --cached --quiet || git commit -m "Update scan data and S radar icons"
           git push
