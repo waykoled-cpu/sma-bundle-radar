@@ -21,9 +21,6 @@ jobs:
           distribution: "temurin"
           java-version: "17"
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Generate S radar icons
         run: |
           python3 -c "import PIL" 2>/dev/null || pip install pillow
@@ -32,7 +29,8 @@ jobs:
       - name: Prepare www folder
         run: |
           mkdir -p www
-          cp index.html data.json manifest.json icon-192.png icon-512.png apple-touch-icon.png www/ 2>/dev/null || cp index.html manifest.json icon-192.png icon-512.png apple-touch-icon.png www/
+          cp index.html manifest.json www/
+          cp data.json icon-192.png icon-512.png apple-touch-icon.png www/ 2>/dev/null || true
 
       - name: Init Capacitor Android
         run: |
