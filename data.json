@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 02:35 UTC",
+  "updated_at": "2026-12-30 02:53 UTC",
   "total_scanned": 2473,
   "candidates": 421,
   "matched": 80,
@@ -296,6 +296,25 @@
       "roe_pct": null,
       "debt_eq": null,
       "reason": "₹426.85 | MCap N/A | 3Y -25.3% | SMA 5.51% | 200SMA -2.9% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "yahoo_symbol": "BANDHANBNK.NS",
+      "price": 145.12,
+      "corr_pct": -40.93,
+      "spread_pct": 11.59,
+      "dist_200_pct": -21.16,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "High Volume"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹145.12 | MCap N/A | 3Y -40.93% | SMA 11.59% | 200SMA -21.2% | Tight SMA Bundle, High Volume | Order block & FII/DII manual तपासा"
     },
     {
       "symbol": "CAMS",
@@ -1198,24 +1217,6 @@
       "roe_pct": null,
       "debt_eq": null,
       "reason": "₹116.51 | MCap N/A | 3Y -30.09% | SMA 9.49% | 200SMA +8.8% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "yahoo_symbol": "BANDHANBNK.NS",
-      "price": 145.12,
-      "corr_pct": -40.93,
-      "spread_pct": 11.59,
-      "dist_200_pct": -21.16,
-      "score": 30,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle"
-      ],
-      "mcap_cr": null,
-      "pe": null,
-      "roe_pct": null,
-      "debt_eq": null,
-      "reason": "₹145.12 | MCap N/A | 3Y -40.93% | SMA 11.59% | 200SMA -21.2% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
     },
     {
       "symbol": "BEPL",
