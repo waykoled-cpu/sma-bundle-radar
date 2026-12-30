@@ -1,253 +1,253 @@
-import csv
-import io
-import json
-import os
-import time
-from datetime import datetime, timezone
-import pandas as pd
-import requests
-import yfinance as yf
-
-WATCHLIST_FILE = "watchlist.csv"
-OUTPUT_FILE = "data.json"
-NSE_EQUITY_URL = "https://archives.nseindia.com/content/equities/EQUITY_L.csv"
-
-
-def load_fallback_symbols():
-    symbols = []
-    if not os.path.exists(WATCHLIST_FILE):
-        return symbols
-    with open(WATCHLIST_FILE, newline="", encoding="utf-8") as f:
-        for row in csv.DictReader(f):
-            sym = row.get("symbol", "").strip()
-            if sym:
-                symbols.append(sym if sym.endswith(".NS") else f"{sym}.NS")
-    return symbols
-
-
-def fetch_all_nse_symbols():
-    headers = {"User-Agent": "Mozilla/5.0", "Accept": "text/csv,*/*"}
-    try:
-        r = requests.get(NSE_EQUITY_URL, headers=headers, timeout=25)
-        r.raise_for_status()
-        df = pd.read_csv(io.StringIO(r.text))
-        sym_col = "SYMBOL" if "SYMBOL" in df.columns else df.columns[0]
-        series_col = (
-            " SERIES"
-            if " SERIES" in df.columns
-            else ("SERIES" if "SERIES" in df.columns else None)
-        )
-        if series_col:
-            df = df[df[series_col].astype(str).str.strip() == "EQ"]
-        symbols = sorted({f"{str(s).strip()}.NS" for s in df[sym_col].dropna().unique()})
-        return symbols if symbols else load_fallback_symbols()
-    except Exception as e:
-        print(f"NSE fetch failed, using fallback: {e}")
-        return load_fallback_symbols()
-
-
-def chunked(lst, size=100):
-    for i in range(0, len(lst), size):
-        yield lst[i : i + size]
-
-
-def build_reason(price, mcap_cr, corr_pct, spread_pct, dist_200_pct, flag, reasons):
-    mcap_txt = f"₹{int(mcap_cr)} Cr" if mcap_cr is not None else "MCap N/A"
-    parts = [
-        f"₹{price}",
-        mcap_txt,
-        f"3Y {corr_pct}%",
-        f"SMA {spread_pct}%",
-        f"200SMA {dist_200_pct:+.1f}%",
-    ]
-    if reasons:
-        parts.append(", ".join(reasons))
-    if flag == "TRAP_RISK":
-        parts.append("Trap/Pump-Dump तपासा")
-    else:
-        parts.append("Order block & FII/DII manual तपासा")
-    return " | ".join(parts)
-
-
-def scan_batch_weekly(symbols, batch_size=100):
-    candidates = []
-    for batch in chunked(symbols, batch_size):
-        try:
-            data = yf.download(
-                tickers=" ".join(batch),
-                period="5y",
-                interval="1wk",
-                group_by="ticker",
-                threads=True,
-                progress=False,
-            )
-        except Exception as e:
-            print(f"Batch error: {e}")
-            continue
-
-        for sym in batch:
-            try:
-                if len(batch) == 1:
-                    df = data
-                else:
-                    if not hasattr(data, "columns") or sym not in data.columns.get_level_values(0):
-                        continue
-                    df = data[sym]
-                if df is None or df.empty:
-                    continue
-                df = df.dropna(subset=["Close", "High", "Low"])
-                if len(df) < 200:
-                    continue
-
-                close = df["Close"]
-                high = df["High"]
-                vol = df["Volume"] if "Volume" in df.columns else pd.Series([0] * len(df))
-
-                price = float(close.iloc[-1])
-                if not (80 <= price <= 1000):
-                    continue
-
-                sma20 = float(close.rolling(20).mean().iloc[-1])
-                sma50 = float(close.rolling(50).mean().iloc[-1])
-                sma100 = float(close.rolling(100).mean().iloc[-1])
-                sma200 = float(close.rolling(200).mean().iloc[-1])
-
-                high_3y = float(high.tail(156).max())
-                corr_pct = round(((price - high_3y) / high_3y) * 100, 2)
-                if corr_pct > -15:
-                    continue
-
-                smas = [sma20, sma50, sma100, sma200]
-                spread_pct = round(((max(smas) - min(smas)) / min(smas)) * 100, 2)
-                dist_200_pct = round(((price - sma200) / sma200) * 100, 2)
-
-                if not (-15 <= dist_200_pct <= 20 or spread_pct <= 25):
-                    continue
-
-                prev_close = float(close.iloc[-2])
-                last_open = float(df["Open"].iloc[-1])
-                prev_high = float(high.iloc[-2])
-                avg_vol_8w = float(vol.tail(9).iloc[:-1].mean())
-                last_vol = float(vol.iloc[-1])
-
-                score = 0
-                reasons = []
-                if spread_pct <= 12:
-                    score += 30
-                    reasons.append("Tight SMA Bundle")
-                elif spread_pct <= 20:
-                    score += 15
-                    reasons.append("Forming Bundle")
-
-                if price >= sma200 and prev_close < sma200:
-                    score += 25
-                    reasons.append("200 SMA Reclaim")
-                elif -5 <= dist_200_pct <= 8:
-                    score += 15
-                    reasons.append("Near 200 SMA")
-
-                if price > last_open and price > prev_high:
-                    score += 20
-                    reasons.append("Weekly Breakout")
-                if avg_vol_8w > 0 and last_vol > (avg_vol_8w * 1.5):
-                    score += 15
-                    reasons.append("High Volume")
-
-                flag = (
-                    "TRAP_RISK"
-                    if (avg_vol_8w > 0 and last_vol > (avg_vol_8w * 4) and price < last_open)
-                    else "GENUINE_WATCH"
-                )
-
-                candidates.append(
-                    {
-                        "symbol": sym.replace(".NS", ""),
-                        "yahoo_symbol": sym,
-                        "price": round(price, 2),
-                        "corr_pct": corr_pct,
-                        "spread_pct": spread_pct,
-                        "dist_200_pct": dist_200_pct,
-                        "score": score,
-                        "flag": flag,
-                        "reasons": reasons,
-                    }
-                )
-            except Exception:
-                continue
-    return candidates
-
-
-def enrich_fundamentals(candidates, limit=80):
-    final_list = []
-    candidates.sort(key=lambda x: x["score"], reverse=True)
-    for item in candidates[:limit]:
-        mcap_cr = None
-        pe = None
-        roe_pct = None
-        debt_eq = None
-        try:
-            info = yf.Ticker(item["yahoo_symbol"]).info or {}
-            mcap_raw = info.get("marketCap")
-            if mcap_raw:
-                mcap_cr = round(mcap_raw / 1e7, 0)
-                if not (2000 <= mcap_cr <= 20000):
-                    continue
-            pe_raw = info.get("trailingPE")
-            roe_raw = info.get("returnOnEquity")
-            de_raw = info.get("debtToEquity")
-            pe = round(pe_raw, 1) if pe_raw else None
-            roe_pct = round(roe_raw * 100, 1) if roe_raw else None
-            debt_eq = round(de_raw / 100, 2) if de_raw is not None else None
-
-            score = item["score"]
-            if roe_raw and roe_raw > 0.10:
-                score += 5
-            if de_raw is not None and de_raw < 100:
-                score += 5
-            item["score"] = score
-        except Exception:
-            pass
-        time.sleep(0.15)
-
-        reason = build_reason(
-            item["price"],
-            mcap_cr,
-            item["corr_pct"],
-            item["spread_pct"],
-            item["dist_200_pct"],
-            item["flag"],
-            item["reasons"],
-        )
-        final_list.append(
-            {
-                **item,
-                "mcap_cr": mcap_cr,
-                "pe": pe,
-                "roe_pct": roe_pct,
-                "debt_eq": debt_eq,
-                "reason": reason,
-            }
-        )
-    final_list.sort(key=lambda x: x["score"], reverse=True)
-    return final_list
-
-
-def main():
-    symbols = fetch_all_nse_symbols()
-    print(f"Loaded symbols: {len(symbols)}")
-    candidates = scan_batch_weekly(symbols, batch_size=100)
-    stocks = enrich_fundamentals(candidates, limit=80)
-    output = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "total_scanned": len(symbols),
-        "candidates": len(candidates),
-        "matched": len(stocks),
-        "stocks": stocks,
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMA Bundle Radar</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#0b0f14" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #121821;
+      --border: #233042;
+      --text: #e6edf3;
+      --muted: #8b9bb4;
+      --green: #16c784;
+      --green-bg: rgba(22, 199, 132, 0.14);
+      --red: #ea3943;
+      --red-bg: rgba(234, 57, 67, 0.14);
     }
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(output, f, indent=2, ensure_ascii=False)
-    print(f"Done: {len(stocks)} matched out of {len(symbols)}")
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding: 14px; max-width: 1120px; margin: auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+    h1 { font-size: 1.35rem; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+    .stat { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px; text-align: center; }
+    .stat .val { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    input, select {
+      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      border-radius: 8px; padding: 8px 10px; font-size: 0.9rem; outline: none;
+    }
+    input { flex: 1; min-width: 180px; }
+    .copy-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-bottom: 14px; }
+    .copy-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .copy-btn { background: var(--green); color: #0b0f14; border: none; border-radius: 6px; padding: 6px 12px; font-weight: 700; cursor: pointer; font-size: 0.82rem; }
+    textarea { width: 100%; height: 100px; background: #0f151e; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px; font-size: 0.85rem; resize: vertical; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; cursor: pointer; transition: border-color .15s; }
+    .card:hover { border-color: var(--green); }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .sym { font-size: 1.15rem; font-weight: 700; }
+    .badge { font-size: 0.72rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
+    .genuine { color: var(--green); background: var(--green-bg); border: 1px solid var(--green); }
+    .trap { color: var(--red); background: var(--red-bg); border: 1px solid var(--red); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: 0.85rem; margin-bottom: 8px; }
+    .lbl { color: var(--muted); }
+    .green-txt { color: var(--green); font-weight: 600; }
+    .red-txt { color: var(--red); font-weight: 600; }
+    .reason { color: #cbd5e1; font-size: 0.8rem; line-height: 1.4; background: #0f151e; border: 1px solid var(--border); border-radius: 8px; padding: 8px; margin-bottom: 10px; }
+    .btn {
+      display: block; width: 100%; text-align: center; text-decoration: none;
+      background: #1d2838; color: var(--text); border: 1px solid var(--border);
+      padding: 8px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; margin-top: 8px;
+    }
+    .modal-bg { position: fixed; inset: 0; background: rgba(0,0,0,.78); display: none; align-items: center; justify-content: center; padding: 14px; z-index: 50; }
+    .modal-bg.open { display: flex; }
+    .modal { background: var(--card); border: 1px solid var(--border); border-radius: 14px; max-width: 640px; width: 100%; max-height: 88vh; overflow-y: auto; padding: 16px; }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .close-btn { background: #1d2838; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+    .sec { margin-bottom: 12px; background: #0f151e; border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+    .sec h3 { font-size: 0.92rem; margin-bottom: 6px; color: var(--green); }
+    .sec.bad h3 { color: var(--red); }
+    ul { padding-left: 18px; font-size: 0.85rem; line-height: 1.5; }
+    .empty { text-align: center; color: var(--muted); padding: 30px; grid-column: 1 / -1; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>SMA Bundle Radar (Tech + Fundamental)</h1>
+      <div class="meta" id="updated">डेटा लोड होत आहे...</div>
+    </div>
+    <div class="meta">₹80–₹1,000 | MCap ₹2k–20k Cr</div>
+  </header>
 
+  <div class="stats">
+    <div class="stat"><div class="lbl">Scanned</div><div class="val" id="sTotal">-</div></div>
+    <div class="stat"><div class="lbl">Matched</div><div class="val green-txt" id="sMatch">-</div></div>
+    <div class="stat"><div class="lbl">Trap Risk</div><div class="val red-txt" id="sTrap">-</div></div>
+  </div>
 
-if __name__ == "__main__":
-    main()
+  <div class="controls">
+    <input id="search" type="text" placeholder="Stock शोधा (उदा. IOC)..." />
+    <select id="flagFilter">
+      <option value="ALL">सर्व Flags</option>
+      <option value="GENUINE_WATCH">Genuine Watch</option>
+      <option value="TRAP_RISK">Trap Risk</option>
+    </select>
+  </div>
+
+  <div class="copy-box">
+    <div class="copy-head">
+      <strong style="font-size:0.9rem;">Copy-Paste Symbols List (एकाखाली एक)</strong>
+      <button class="copy-btn" id="copyBtn" type="button">Copy All</button>
+    </div>
+    <textarea id="symbolBox" readonly placeholder="Symbols येथे दिसतील..."></textarea>
+  </div>
+
+  <div class="grid" id="list"></div>
+
+  <div class="modal-bg" id="modalBg">
+    <div class="modal" id="modalBox"></div>
+  </div>
+
+  <script>
+    let allStocks = [];
+
+    function openReport(sym) {
+      const s = allStocks.find(x => x.symbol === sym);
+      if (!s) return;
+
+      const goodHtml = (s.good_points || []).length
+        ? s.good_points.map(g => `<li>${g.title} — <strong>Impact: ${g.impact}</strong></li>`).join("")
+        : "<li>डेटा मर्यादित</li>";
+      const badHtml = (s.bad_points || []).length
+        ? s.bad_points.map(b => `<li>${b.title} — <strong>Impact: ${b.impact}</strong></li>`).join("")
+        : "<li>मोठा धोका नोंदवलेला नाही</li>";
+      const peersTxt = (s.peers || []).length ? s.peers.join(", ") : "उपलब्ध नाहीत";
+      const tvUrl = `https://www.tradingview.com/chart/?symbol=NSE:${s.symbol}`;
+
+      document.getElementById("modalBox").innerHTML = `
+        <div class="modal-head">
+          <div>
+            <h2>${s.symbol} — Fundamental & Technical Report</h2>
+            <div class="meta">${s.sector || "General"} | ${s.fundamental_verdict || ""}</div>
+          </div>
+          <button class="close-btn" id="closeModal" type="button">बंद करा ✕</button>
+        </div>
+
+        <div class="sec">
+          <h3>हा Stock का निवडला गेला? (Selection Reason)</h3>
+          <div style="font-size:0.86rem;line-height:1.45;">${s.selection_reason || s.reason || "-"}</div>
+        </div>
+
+        <div class="sec">
+          <h3>मुख्य आर्थिक आकडे (Key Metrics)</h3>
+          <div class="row">
+            <div><span class="lbl">Price:</span> <strong>₹${s.price ?? "-"}</strong></div>
+            <div><span class="lbl">MCap:</span> <strong>${s.mcap_cr ? "₹" + s.mcap_cr + " Cr" : "-"}</strong></div>
+            <div><span class="lbl">P/E:</span> <strong>${s.pe ?? "-"}</strong></div>
+            <div><span class="lbl">ROE:</span> <strong>${s.roe_pct != null ? s.roe_pct + "%" : "-"}</strong></div>
+            <div><span class="lbl">Revenue YoY:</span> <strong>${s.rev_yoy_pct != null ? s.rev_yoy_pct + "%" : "-"}</strong></div>
+            <div><span class="lbl">Profit YoY / QoQ:</span> <strong>${s.profit_yoy_pct ?? "-"}% / ${s.profit_qoq_pct ?? "-"}%</strong></div>
+            <div><span class="lbl">Cashflow (OCF):</span> <strong>${s.ocf_status || "-"}</strong></div>
+            <div><span class="lbl">Loan / Debt:</span> <strong>${s.debt_trend || "-"}</strong></div>
+          </div>
+          <div style="font-size:0.84rem;"><span class="lbl">Peers (समान क्षेत्र):</span> <strong>${peersTxt}</strong></div>
+        </div>
+
+        <div class="sec">
+          <h3>चांगल्या बाबी (Good Signs & Impact)</h3>
+          <ul>${goodHtml}</ul>
+        </div>
+
+        <div class="sec bad">
+          <h3>धोके / कमकुवत बाबी (Bad Signs & Impact)</h3>
+          <ul>${badHtml}</ul>
+        </div>
+
+        <a class="btn" href="${tvUrl}" target="_blank" rel="noopener">TradingView Chart उघडा ↗</a>
+      `;
+
+      document.getElementById("modalBg").classList.add("open");
+      document.getElementById("closeModal").addEventListener("click", () => {
+        document.getElementById("modalBg").classList.remove("open");
+      });
+    }
+
+    function render() {
+      const q = document.getElementById("search").value.trim().toUpperCase();
+      const fl = document.getElementById("flagFilter").value;
+      const list = document.getElementById("list");
+      const box = document.getElementById("symbolBox");
+
+      const filtered = allStocks.filter(s => {
+        const matchQ = !q || (s.symbol || "").toUpperCase().includes(q);
+        const matchF = fl === "ALL" || s.flag === fl;
+        return matchQ && matchF;
+      });
+
+      box.value = filtered.map(s => "NSE:" + s.symbol).join("\n");
+
+      if (!filtered.length) {
+        list.innerHTML = `<div class="empty">सध्या कोणताही stock filter मध्ये बसला नाही.</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(s => {
+        const isTrap = s.flag === "TRAP_RISK";
+        const badgeCls = isTrap ? "trap" : "genuine";
+        const badgeTxt = isTrap ? "TRAP RISK" : (s.fundamental_verdict || "GENUINE WATCH");
+        const dist = Number(s.dist_200_pct ?? 0);
+        const distCls = dist >= 0 ? "green-txt" : "red-txt";
+
+        return `
+          <div class="card" onclick="openReport('${s.symbol}')">
+            <div class="top">
+              <div class="sym">${s.symbol}</div>
+              <span class="badge ${badgeCls}">${badgeTxt}</span>
+            </div>
+            <div class="row">
+              <div><span class="lbl">Price:</span> <strong>₹${s.price ?? "-"}</strong></div>
+              <div><span class="lbl">Combined:</span> <strong class="green-txt">${s.score ?? 0}/100</strong></div>
+              <div><span class="lbl">Tech / Fund:</span> <strong>${s.tech_score ?? "-"} / ${s.fundamental_score ?? "-"}</strong></div>
+              <div><span class="lbl">P/E:</span> <strong>${s.pe ?? "-"}</strong></div>
+              <div><span class="lbl">Rev YoY:</span> <strong>${s.rev_yoy_pct != null ? s.rev_yoy_pct + "%" : "-"}</strong></div>
+              <div><span class="lbl">OCF / Debt:</span> <strong>${s.ocf_status || "-"}</strong></div>
+            </div>
+            <div class="reason">${s.selection_reason || s.reason || "Report पाहण्यासाठी क्लिक कर."}</div>
+            <div class="meta">पूर्ण Fundamental Report पाहण्यासाठी Card वर क्लिक कर ▸</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function load() {
+      try {
+        const res = await fetch("data.json?t=" + Date.now());
+        if (!res.ok) throw new Error("data.json सापडली नाही");
+        const data = await res.json();
+        allStocks = data.stocks || [];
+        document.getElementById("updated").textContent = "Last Updated: " + (data.updated_at || "-");
+        document.getElementById("sTotal").textContent = data.total_scanned ?? 0;
+        document.getElementById("sMatch").textContent = data.matched ?? allStocks.length;
+        document.getElementById("sTrap").textContent = allStocks.filter(x => x.flag === "TRAP_RISK").length;
+        render();
+      } catch (e) {
+        document.getElementById("updated").textContent = "आधी Actions मधून scanner run कर.";
+        document.getElementById("list").innerHTML = `<div class="empty">${e.message}</div>`;
+      }
+    }
+
+    document.getElementById("modalBg").addEventListener("click", (e) => {
+      if (e.target.id === "modalBg") e.target.classList.remove("open");
+    });
+    document.getElementById("search").addEventListener("input", render);
+    document.getElementById("flagFilter").addEventListener("change", render);
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      const box = document.getElementById("symbolBox");
+      box.select();
+      try { await navigator.clipboard.writeText(box.value); } catch (_) { document.execCommand("copy"); }
+      const btn = document.getElementById("copyBtn");
+      btn.textContent = "Copied!";
+      setTimeout(() => (btn.textContent = "Copy All"), 1500);
+    });
+    load();
+  </script>
+</body>
+</html>
