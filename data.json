@@ -1,48 +1,1512 @@
 {
-  "updated_at": "2026-12-29 22:03 UTC",
-  "total_scanned": 25,
-  "matched": 2,
+  "updated_at": "2026-12-30 02:35 UTC",
+  "total_scanned": 2473,
+  "candidates": 421,
+  "matched": 80,
   "stocks": [
     {
-      "symbol": "IOC",
-      "yahoo_symbol": "IOC.NS",
-      "price": 147.0,
+      "symbol": "EPL",
+      "yahoo_symbol": "EPL.NS",
+      "price": 216.44,
+      "corr_pct": -23.55,
+      "spread_pct": 10.7,
+      "dist_200_pct": 3.29,
+      "score": 75,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "200 SMA Reclaim",
+        "Weekly Breakout"
+      ],
       "mcap_cr": null,
-      "correction_pct": -20.52,
-      "sma20": 138.97,
-      "sma50": 143.62,
-      "sma100": 140.19,
-      "sma200": 128.37,
-      "sma_spread_pct": 11.88,
-      "dist_200_pct": 14.52,
-      "pe": 4.2,
-      "roe_pct": 22.6,
-      "debt_eq": 0.58,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹216.44 | MCap N/A | 3Y -23.55% | SMA 10.7% | 200SMA +3.3% | Tight SMA Bundle, 200 SMA Reclaim, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "MANORG",
+      "yahoo_symbol": "MANORG.NS",
+      "price": 459.3,
+      "corr_pct": -36.21,
+      "spread_pct": 6.86,
+      "dist_200_pct": 2.47,
+      "score": 75,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "200 SMA Reclaim",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹459.3 | MCap N/A | 3Y -36.21% | SMA 6.86% | 200SMA +2.5% | Tight SMA Bundle, 200 SMA Reclaim, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "RELIGARE",
+      "yahoo_symbol": "RELIGARE.NS",
+      "price": 237.61,
+      "corr_pct": -25.75,
+      "spread_pct": 2.97,
+      "dist_200_pct": 2.76,
+      "score": 65,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹237.61 | MCap N/A | 3Y -25.75% | SMA 2.97% | 200SMA +2.8% | Tight SMA Bundle, Near 200 SMA, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "SIRCA",
+      "yahoo_symbol": "SIRCA.NS",
+      "price": 400.55,
+      "corr_pct": -25.32,
+      "spread_pct": 11.88,
+      "dist_200_pct": 6.38,
+      "score": 65,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹400.55 | MCap N/A | 3Y -25.32% | SMA 11.88% | 200SMA +6.4% | Tight SMA Bundle, Near 200 SMA, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "SUPRAJIT",
+      "yahoo_symbol": "SUPRAJIT.NS",
+      "price": 464.75,
+      "corr_pct": -26.1,
+      "spread_pct": 8.53,
+      "dist_200_pct": 6.91,
+      "score": 65,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹464.75 | MCap N/A | 3Y -26.1% | SMA 8.53% | 200SMA +6.9% | Tight SMA Bundle, Near 200 SMA, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "GAEL",
+      "yahoo_symbol": "GAEL.NS",
+      "price": 145.33,
+      "corr_pct": -30.53,
+      "spread_pct": 15.91,
+      "dist_200_pct": 4.85,
       "score": 60,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "200 SMA Reclaim",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹145.33 | MCap N/A | 3Y -30.53% | SMA 15.91% | 200SMA +4.8% | Forming Bundle, 200 SMA Reclaim, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "yahoo_symbol": "JMFINANCIL.NS",
+      "price": 109.36,
+      "corr_pct": -43.04,
+      "spread_pct": 18.54,
+      "dist_200_pct": 1.51,
+      "score": 60,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "200 SMA Reclaim",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹109.36 | MCap N/A | 3Y -43.04% | SMA 18.54% | 200SMA +1.5% | Forming Bundle, 200 SMA Reclaim, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "MASKINVEST",
+      "yahoo_symbol": "MASKINVEST.NS",
+      "price": 167.07,
+      "corr_pct": -42.87,
+      "spread_pct": 24.47,
+      "dist_200_pct": 34.79,
+      "score": 60,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "200 SMA Reclaim",
+        "Weekly Breakout",
+        "High Volume"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹167.07 | MCap N/A | 3Y -42.87% | SMA 24.47% | 200SMA +34.8% | 200 SMA Reclaim, Weekly Breakout, High Volume | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "GREENLAM",
+      "yahoo_symbol": "GREENLAM.NS",
+      "price": 230.27,
+      "corr_pct": -30.02,
+      "spread_pct": 8.33,
+      "dist_200_pct": -5.51,
+      "score": 50,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Weekly Breakout"
-      ]
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹230.27 | MCap N/A | 3Y -30.02% | SMA 8.33% | 200SMA -5.5% | Tight SMA Bundle, Weekly Breakout | Order block & FII/DII manual तपासा"
     },
     {
-      "symbol": "ASHOKLEY",
-      "yahoo_symbol": "ASHOKLEY.NS",
-      "price": 134.25,
-      "mcap_cr": null,
-      "correction_pct": -36.23,
-      "sma20": 155.47,
-      "sma50": 163.1,
-      "sma100": 144.48,
-      "sma200": 116.91,
-      "sma_spread_pct": 39.51,
-      "dist_200_pct": 14.83,
-      "pe": 22.2,
-      "roe_pct": 22.6,
-      "debt_eq": 3.77,
-      "score": 5,
+      "symbol": "GUJALKALI",
+      "yahoo_symbol": "GUJALKALI.NS",
+      "price": 570.6,
+      "corr_pct": -33.17,
+      "spread_pct": 10.34,
+      "dist_200_pct": -9.32,
+      "score": 50,
       "flag": "GENUINE_WATCH",
-      "reasons": []
+      "reasons": [
+        "Tight SMA Bundle",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹570.6 | MCap N/A | 3Y -33.17% | SMA 10.34% | 200SMA -9.3% | Tight SMA Bundle, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "IOC",
+      "yahoo_symbol": "IOC.NS",
+      "price": 147.0,
+      "corr_pct": -18.87,
+      "spread_pct": 11.91,
+      "dist_200_pct": 16.89,
+      "score": 50,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹147.0 | MCap N/A | 3Y -18.87% | SMA 11.91% | 200SMA +16.9% | Tight SMA Bundle, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "VMART",
+      "yahoo_symbol": "VMART.NS",
+      "price": 759.0,
+      "corr_pct": -32.74,
+      "spread_pct": 11.87,
+      "dist_200_pct": 8.62,
+      "score": 50,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹759.0 | MCap N/A | 3Y -32.74% | SMA 11.87% | 200SMA +8.6% | Tight SMA Bundle, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "ADFFOODS",
+      "yahoo_symbol": "ADFFOODS.NS",
+      "price": 233.01,
+      "corr_pct": -33.51,
+      "spread_pct": 9.41,
+      "dist_200_pct": 1.85,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹233.01 | MCap N/A | 3Y -33.51% | SMA 9.41% | 200SMA +1.9% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "ALLDIGI",
+      "yahoo_symbol": "ALLDIGI.NS",
+      "price": 783.35,
+      "corr_pct": -29.07,
+      "spread_pct": 9.39,
+      "dist_200_pct": 4.3,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹783.35 | MCap N/A | 3Y -29.07% | SMA 9.39% | 200SMA +4.3% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "yahoo_symbol": "APOLLOTYRE.NS",
+      "price": 426.85,
+      "corr_pct": -25.3,
+      "spread_pct": 5.51,
+      "dist_200_pct": -2.89,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹426.85 | MCap N/A | 3Y -25.3% | SMA 5.51% | 200SMA -2.9% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CAMS",
+      "yahoo_symbol": "CAMS.NS",
+      "price": 704.5,
+      "corr_pct": -32.12,
+      "spread_pct": 8.96,
+      "dist_200_pct": 4.55,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹704.5 | MCap N/A | 3Y -32.12% | SMA 8.96% | 200SMA +4.5% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CANFINHOME",
+      "yahoo_symbol": "CANFINHOME.NS",
+      "price": 747.6,
+      "corr_pct": -21.48,
+      "spread_pct": 7.09,
+      "dist_200_pct": -0.91,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹747.6 | MCap N/A | 3Y -21.48% | SMA 7.09% | 200SMA -0.9% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CANTABIL",
+      "yahoo_symbol": "CANTABIL.NS",
+      "price": 256.58,
+      "corr_pct": -22.44,
+      "spread_pct": 5.57,
+      "dist_200_pct": 7.33,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹256.58 | MCap N/A | 3Y -22.44% | SMA 5.57% | 200SMA +7.3% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CENTENKA",
+      "yahoo_symbol": "CENTENKA.NS",
+      "price": 459.05,
+      "corr_pct": -44.83,
+      "spread_pct": 6.43,
+      "dist_200_pct": -4.17,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹459.05 | MCap N/A | 3Y -44.83% | SMA 6.43% | 200SMA -4.2% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CLSEL",
+      "yahoo_symbol": "CLSEL.NS",
+      "price": 253.45,
+      "corr_pct": -42.23,
+      "spread_pct": 9.97,
+      "dist_200_pct": -1.53,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹253.45 | MCap N/A | 3Y -42.23% | SMA 9.97% | 200SMA -1.5% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "COSMOFIRST",
+      "yahoo_symbol": "COSMOFIRST.NS",
+      "price": 741.7,
+      "corr_pct": -42.77,
+      "spread_pct": 11.04,
+      "dist_200_pct": 0.48,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹741.7 | MCap N/A | 3Y -42.77% | SMA 11.04% | 200SMA +0.5% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "DHARMAJ",
+      "yahoo_symbol": "DHARMAJ.NS",
+      "price": 268.69,
+      "corr_pct": -31.04,
+      "spread_pct": 2.75,
+      "dist_200_pct": 5.73,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹268.69 | MCap N/A | 3Y -31.04% | SMA 2.75% | 200SMA +5.7% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "DLINKINDIA",
+      "yahoo_symbol": "DLINKINDIA.NS",
+      "price": 397.5,
+      "corr_pct": -39.71,
+      "spread_pct": 9.96,
+      "dist_200_pct": 2.77,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹397.5 | MCap N/A | 3Y -39.71% | SMA 9.96% | 200SMA +2.8% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "EIHOTEL",
+      "yahoo_symbol": "EIHOTEL.NS",
+      "price": 347.7,
+      "corr_pct": -29.98,
+      "spread_pct": 8.26,
+      "dist_200_pct": 5.22,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹347.7 | MCap N/A | 3Y -29.98% | SMA 8.26% | 200SMA +5.2% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "ELDEHSG",
+      "yahoo_symbol": "ELDEHSG.NS",
+      "price": 779.9,
+      "corr_pct": -31.5,
+      "spread_pct": 2.49,
+      "dist_200_pct": -1.24,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹779.9 | MCap N/A | 3Y -31.5% | SMA 2.49% | 200SMA -1.2% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "yahoo_symbol": "ELGIEQUIP.NS",
+      "price": 533.85,
+      "corr_pct": -32.4,
+      "spread_pct": 10.85,
+      "dist_200_pct": -2.36,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹533.85 | MCap N/A | 3Y -32.4% | SMA 10.85% | 200SMA -2.4% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "FACT",
+      "yahoo_symbol": "FACT.NS",
+      "price": 780.45,
+      "corr_pct": -34.16,
+      "spread_pct": 8.91,
+      "dist_200_pct": 1.79,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹780.45 | MCap N/A | 3Y -34.16% | SMA 8.91% | 200SMA +1.8% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "GARFIBRES",
+      "yahoo_symbol": "GARFIBRES.NS",
+      "price": 697.65,
+      "corr_pct": -28.29,
+      "spread_pct": 6.66,
+      "dist_200_pct": -2.95,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹697.65 | MCap N/A | 3Y -28.29% | SMA 6.66% | 200SMA -3.0% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "GODREJAGRO",
+      "yahoo_symbol": "GODREJAGRO.NS",
+      "price": 589.95,
+      "corr_pct": -30.64,
+      "spread_pct": 9.05,
+      "dist_200_pct": -1.07,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹589.95 | MCap N/A | 3Y -30.64% | SMA 9.05% | 200SMA -1.1% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "GREENPLY",
+      "yahoo_symbol": "GREENPLY.NS",
+      "price": 245.8,
+      "corr_pct": -40.13,
+      "spread_pct": 6.9,
+      "dist_200_pct": -6.13,
+      "score": 45,
+      "flag": "TRAP_RISK",
+      "reasons": [
+        "Tight SMA Bundle",
+        "High Volume"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹245.8 | MCap N/A | 3Y -40.13% | SMA 6.9% | 200SMA -6.1% | Tight SMA Bundle, High Volume | Trap/Pump-Dump तपासा"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "yahoo_symbol": "HDFCBANK.NS",
+      "price": 850.75,
+      "corr_pct": -15.26,
+      "spread_pct": 11.37,
+      "dist_200_pct": 4.0,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹850.75 | MCap N/A | 3Y -15.26% | SMA 11.37% | 200SMA +4.0% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "HNDFDS",
+      "yahoo_symbol": "HNDFDS.NS",
+      "price": 552.3,
+      "corr_pct": -19.54,
+      "spread_pct": 6.89,
+      "dist_200_pct": 1.62,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹552.3 | MCap N/A | 3Y -19.54% | SMA 6.89% | 200SMA +1.6% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "JAYAGROGN",
+      "yahoo_symbol": "JAYAGROGN.NS",
+      "price": 224.13,
+      "corr_pct": -35.54,
+      "spread_pct": 8.77,
+      "dist_200_pct": -1.49,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹224.13 | MCap N/A | 3Y -35.54% | SMA 8.77% | 200SMA -1.5% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "JINDALPOLY",
+      "yahoo_symbol": "JINDALPOLY.NS",
+      "price": 626.1,
+      "corr_pct": -45.02,
+      "spread_pct": 5.56,
+      "dist_200_pct": -3.65,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹626.1 | MCap N/A | 3Y -45.02% | SMA 5.56% | 200SMA -3.6% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "JKPAPER",
+      "yahoo_symbol": "JKPAPER.NS",
+      "price": 357.9,
+      "corr_pct": -41.99,
+      "spread_pct": 5.68,
+      "dist_200_pct": -3.78,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹357.9 | MCap N/A | 3Y -41.99% | SMA 5.68% | 200SMA -3.8% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "JSWENERGY",
+      "yahoo_symbol": "JSWENERGY.NS",
+      "price": 482.25,
+      "corr_pct": -39.64,
+      "spread_pct": 3.13,
+      "dist_200_pct": -3.93,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹482.25 | MCap N/A | 3Y -39.64% | SMA 3.13% | 200SMA -3.9% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "yahoo_symbol": "LICHSGFIN.NS",
+      "price": 560.05,
+      "corr_pct": -28.74,
+      "spread_pct": 3.81,
+      "dist_200_pct": 5.24,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹560.05 | MCap N/A | 3Y -28.74% | SMA 3.81% | 200SMA +5.2% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "LICI",
+      "yahoo_symbol": "LICI.NS",
+      "price": 403.6,
+      "corr_pct": -31.5,
+      "spread_pct": 1.88,
+      "dist_200_pct": -0.1,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹403.6 | MCap N/A | 3Y -31.5% | SMA 1.88% | 200SMA -0.1% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "LINCOLN",
+      "yahoo_symbol": "LINCOLN.NS",
+      "price": 620.65,
+      "corr_pct": -36.25,
+      "spread_pct": 3.95,
+      "dist_200_pct": 8.51,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "High Volume"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹620.65 | MCap N/A | 3Y -36.25% | SMA 3.95% | 200SMA +8.5% | Tight SMA Bundle, High Volume | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "MIDHANI",
+      "yahoo_symbol": "MIDHANI.NS",
+      "price": 386.0,
+      "corr_pct": -28.64,
+      "spread_pct": 9.35,
+      "dist_200_pct": 5.04,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹386.0 | MCap N/A | 3Y -28.64% | SMA 9.35% | 200SMA +5.0% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "NAHARINDUS",
+      "yahoo_symbol": "NAHARINDUS.NS",
+      "price": 118.1,
+      "corr_pct": -32.32,
+      "spread_pct": 10.11,
+      "dist_200_pct": -3.6,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹118.1 | MCap N/A | 3Y -32.32% | SMA 10.11% | 200SMA -3.6% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "NUVOCO",
+      "yahoo_symbol": "NUVOCO.NS",
+      "price": 333.55,
+      "corr_pct": -30.15,
+      "spread_pct": 6.57,
+      "dist_200_pct": -4.12,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹333.55 | MCap N/A | 3Y -30.15% | SMA 6.57% | 200SMA -4.1% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "POWERGRID",
+      "yahoo_symbol": "POWERGRID.NS",
+      "price": 266.7,
+      "corr_pct": -21.57,
+      "spread_pct": 8.46,
+      "dist_200_pct": 4.65,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹266.7 | MCap N/A | 3Y -21.57% | SMA 8.46% | 200SMA +4.7% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "PPAP",
+      "yahoo_symbol": "PPAP.NS",
+      "price": 218.04,
+      "corr_pct": -41.86,
+      "spread_pct": 11.08,
+      "dist_200_pct": 2.29,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹218.04 | MCap N/A | 3Y -41.86% | SMA 11.08% | 200SMA +2.3% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "PSPPROJECT",
+      "yahoo_symbol": "PSPPROJECT.NS",
+      "price": 722.0,
+      "corr_pct": -36.83,
+      "spread_pct": 8.92,
+      "dist_200_pct": -2.41,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹722.0 | MCap N/A | 3Y -36.83% | SMA 8.92% | 200SMA -2.4% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "PTC",
+      "yahoo_symbol": "PTC.NS",
+      "price": 131.43,
+      "corr_pct": -33.09,
+      "spread_pct": 10.22,
+      "dist_200_pct": -2.56,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹131.43 | MCap N/A | 3Y -33.09% | SMA 10.22% | 200SMA -2.6% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "TAINWALCHM",
+      "yahoo_symbol": "TAINWALCHM.NS",
+      "price": 192.95,
+      "corr_pct": -40.75,
+      "spread_pct": 11.15,
+      "dist_200_pct": 5.65,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹192.95 | MCap N/A | 3Y -40.75% | SMA 11.15% | 200SMA +5.7% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "VETO",
+      "yahoo_symbol": "VETO.NS",
+      "price": 117.11,
+      "corr_pct": -38.92,
+      "spread_pct": 10.91,
+      "dist_200_pct": -1.97,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹117.11 | MCap N/A | 3Y -38.92% | SMA 10.91% | 200SMA -2.0% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "WIPL",
+      "yahoo_symbol": "WIPL.NS",
+      "price": 162.15,
+      "corr_pct": -39.15,
+      "spread_pct": 4.03,
+      "dist_200_pct": 3.08,
+      "score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹162.15 | MCap N/A | 3Y -39.15% | SMA 4.03% | 200SMA +3.1% | Tight SMA Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BAJAJHCARE",
+      "yahoo_symbol": "BAJAJHCARE.NS",
+      "price": 543.45,
+      "corr_pct": -26.55,
+      "spread_pct": 24.81,
+      "dist_200_pct": 37.89,
+      "score": 35,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Weekly Breakout",
+        "High Volume"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹543.45 | MCap N/A | 3Y -26.55% | SMA 24.81% | 200SMA +37.9% | Weekly Breakout, High Volume | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CSBBANK",
+      "yahoo_symbol": "CSBBANK.NS",
+      "price": 284.05,
+      "corr_pct": -50.55,
+      "spread_pct": 17.88,
+      "dist_200_pct": -17.65,
+      "score": 35,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹284.05 | MCap N/A | 3Y -50.55% | SMA 17.88% | 200SMA -17.6% | Forming Bundle, Weekly Breakout | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "EMAMILTD",
+      "yahoo_symbol": "EMAMILTD.NS",
+      "price": 432.8,
+      "corr_pct": -47.03,
+      "spread_pct": 28.48,
+      "dist_200_pct": -13.19,
+      "score": 35,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Weekly Breakout",
+        "High Volume"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹432.8 | MCap N/A | 3Y -47.03% | SMA 28.48% | 200SMA -13.2% | Weekly Breakout, High Volume | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "HUDCO",
+      "yahoo_symbol": "HUDCO.NS",
+      "price": 153.96,
+      "corr_pct": -53.05,
+      "spread_pct": 20.23,
+      "dist_200_pct": -10.54,
+      "score": 35,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Weekly Breakout",
+        "High Volume"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹153.96 | MCap N/A | 3Y -53.05% | SMA 20.23% | 200SMA -10.5% | Weekly Breakout, High Volume | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "20MICRONS",
+      "yahoo_symbol": "20MICRONS.NS",
+      "price": 162.4,
+      "corr_pct": -52.84,
+      "spread_pct": 7.7,
+      "dist_200_pct": -12.26,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹162.4 | MCap N/A | 3Y -52.84% | SMA 7.7% | 200SMA -12.3% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "AAATECH",
+      "yahoo_symbol": "AAATECH.NS",
+      "price": 83.54,
+      "corr_pct": -46.47,
+      "spread_pct": 8.35,
+      "dist_200_pct": -5.09,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹83.54 | MCap N/A | 3Y -46.47% | SMA 8.35% | 200SMA -5.1% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "AARTIDRUGS",
+      "yahoo_symbol": "AARTIDRUGS.NS",
+      "price": 531.7,
+      "corr_pct": -15.62,
+      "spread_pct": 11.9,
+      "dist_200_pct": 17.36,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹531.7 | MCap N/A | 3Y -15.62% | SMA 11.9% | 200SMA +17.4% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "AARVI",
+      "yahoo_symbol": "AARVI.NS",
+      "price": 117.81,
+      "corr_pct": -32.94,
+      "spread_pct": 8.11,
+      "dist_200_pct": -7.1,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹117.81 | MCap N/A | 3Y -32.94% | SMA 8.11% | 200SMA -7.1% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "AHLEAST",
+      "yahoo_symbol": "AHLEAST.NS",
+      "price": 132.12,
+      "corr_pct": -32.45,
+      "spread_pct": 7.66,
+      "dist_200_pct": -6.35,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹132.12 | MCap N/A | 3Y -32.45% | SMA 7.66% | 200SMA -6.3% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "ALEMBICLTD",
+      "yahoo_symbol": "ALEMBICLTD.NS",
+      "price": 107.8,
+      "corr_pct": -33.09,
+      "spread_pct": 10.42,
+      "dist_200_pct": 13.12,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹107.8 | MCap N/A | 3Y -33.09% | SMA 10.42% | 200SMA +13.1% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "ARVSMART",
+      "yahoo_symbol": "ARVSMART.NS",
+      "price": 650.1,
+      "corr_pct": -35.74,
+      "spread_pct": 6.45,
+      "dist_200_pct": 10.94,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹650.1 | MCap N/A | 3Y -35.74% | SMA 6.45% | 200SMA +10.9% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "ASPINWALL",
+      "yahoo_symbol": "ASPINWALL.NS",
+      "price": 204.71,
+      "corr_pct": -39.05,
+      "spread_pct": 6.35,
+      "dist_200_pct": -16.15,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹204.71 | MCap N/A | 3Y -39.05% | SMA 6.35% | 200SMA -16.1% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BALMLAWRIE",
+      "yahoo_symbol": "BALMLAWRIE.NS",
+      "price": 158.11,
+      "corr_pct": -44.6,
+      "spread_pct": 9.34,
+      "dist_200_pct": -12.11,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹158.11 | MCap N/A | 3Y -44.6% | SMA 9.34% | 200SMA -12.1% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BANARBEADS",
+      "yahoo_symbol": "BANARBEADS.NS",
+      "price": 116.51,
+      "corr_pct": -30.09,
+      "spread_pct": 9.49,
+      "dist_200_pct": 8.85,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹116.51 | MCap N/A | 3Y -30.09% | SMA 9.49% | 200SMA +8.8% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "yahoo_symbol": "BANDHANBNK.NS",
+      "price": 145.12,
+      "corr_pct": -40.93,
+      "spread_pct": 11.59,
+      "dist_200_pct": -21.16,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹145.12 | MCap N/A | 3Y -40.93% | SMA 11.59% | 200SMA -21.2% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BEPL",
+      "yahoo_symbol": "BEPL.NS",
+      "price": 99.72,
+      "corr_pct": -38.79,
+      "spread_pct": 16.63,
+      "dist_200_pct": 0.89,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹99.72 | MCap N/A | 3Y -38.79% | SMA 16.63% | 200SMA +0.9% | Forming Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BERGEPAINT",
+      "yahoo_symbol": "BERGEPAINT.NS",
+      "price": 420.9,
+      "corr_pct": -32.18,
+      "spread_pct": 11.33,
+      "dist_200_pct": -18.7,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹420.9 | MCap N/A | 3Y -32.18% | SMA 11.33% | 200SMA -18.7% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "BHARATGEAR",
+      "yahoo_symbol": "BHARATGEAR.NS",
+      "price": 93.65,
+      "corr_pct": -38.72,
+      "spread_pct": 7.16,
+      "dist_200_pct": -11.69,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹93.65 | MCap N/A | 3Y -38.72% | SMA 7.16% | 200SMA -11.7% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CARYSIL",
+      "yahoo_symbol": "CARYSIL.NS",
+      "price": 835.05,
+      "corr_pct": -34.64,
+      "spread_pct": 19.02,
+      "dist_200_pct": 0.47,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹835.05 | MCap N/A | 3Y -34.64% | SMA 19.02% | 200SMA +0.5% | Forming Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CENTURYPLY",
+      "yahoo_symbol": "CENTURYPLY.NS",
+      "price": 592.75,
+      "corr_pct": -36.44,
+      "spread_pct": 10.69,
+      "dist_200_pct": -16.98,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹592.75 | MCap N/A | 3Y -36.44% | SMA 10.69% | 200SMA -17.0% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CREDITACC",
+      "yahoo_symbol": "CREDITACC.NS",
+      "price": 879.2,
+      "corr_pct": -50.51,
+      "spread_pct": 9.99,
+      "dist_200_pct": -30.28,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹879.2 | MCap N/A | 3Y -50.51% | SMA 9.99% | 200SMA -30.3% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "CREST",
+      "yahoo_symbol": "CREST.NS",
+      "price": 305.95,
+      "corr_pct": -50.52,
+      "spread_pct": 4.5,
+      "dist_200_pct": -13.69,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹305.95 | MCap N/A | 3Y -50.52% | SMA 4.5% | 200SMA -13.7% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "DATAMATICS",
+      "yahoo_symbol": "DATAMATICS.NS",
+      "price": 643.05,
+      "corr_pct": -41.9,
+      "spread_pct": 13.92,
+      "dist_200_pct": -2.48,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹643.05 | MCap N/A | 3Y -41.9% | SMA 13.92% | 200SMA -2.5% | Forming Bundle, Near 200 SMA | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "DICIND",
+      "yahoo_symbol": "DICIND.NS",
+      "price": 454.95,
+      "corr_pct": -45.19,
+      "spread_pct": 5.49,
+      "dist_200_pct": -15.27,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹454.95 | MCap N/A | 3Y -45.19% | SMA 5.49% | 200SMA -15.3% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "DLF",
+      "yahoo_symbol": "DLF.NS",
+      "price": 780.0,
+      "corr_pct": -17.31,
+      "spread_pct": 11.13,
+      "dist_200_pct": 14.33,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹780.0 | MCap N/A | 3Y -17.31% | SMA 11.13% | 200SMA +14.3% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "DMCC",
+      "yahoo_symbol": "DMCC.NS",
+      "price": 209.06,
+      "corr_pct": -53.07,
+      "spread_pct": 10.76,
+      "dist_200_pct": -26.79,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹209.06 | MCap N/A | 3Y -53.07% | SMA 10.76% | 200SMA -26.8% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "EVEREADY",
+      "yahoo_symbol": "EVEREADY.NS",
+      "price": 300.5,
+      "corr_pct": -39.86,
+      "spread_pct": 8.61,
+      "dist_200_pct": -13.43,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹300.5 | MCap N/A | 3Y -39.86% | SMA 8.61% | 200SMA -13.4% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "EXCELINDUS",
+      "yahoo_symbol": "EXCELINDUS.NS",
+      "price": 905.4,
+      "corr_pct": -47.23,
+      "spread_pct": 9.1,
+      "dist_200_pct": -11.39,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹905.4 | MCap N/A | 3Y -47.23% | SMA 9.1% | 200SMA -11.4% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "EXIDEIND",
+      "yahoo_symbol": "EXIDEIND.NS",
+      "price": 409.2,
+      "corr_pct": -33.13,
+      "spread_pct": 10.02,
+      "dist_200_pct": 12.91,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹409.2 | MCap N/A | 3Y -33.13% | SMA 10.02% | 200SMA +12.9% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "GAIL",
+      "yahoo_symbol": "GAIL.NS",
+      "price": 179.0,
+      "corr_pct": -19.39,
+      "spread_pct": 11.1,
+      "dist_200_pct": 14.3,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹179.0 | MCap N/A | 3Y -19.39% | SMA 11.1% | 200SMA +14.3% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
+    },
+    {
+      "symbol": "GENUSPOWER",
+      "yahoo_symbol": "GENUSPOWER.NS",
+      "price": 219.25,
+      "corr_pct": -54.49,
+      "spread_pct": 6.96,
+      "dist_200_pct": -23.1,
+      "score": 30,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle"
+      ],
+      "mcap_cr": null,
+      "pe": null,
+      "roe_pct": null,
+      "debt_eq": null,
+      "reason": "₹219.25 | MCap N/A | 3Y -54.49% | SMA 6.96% | 200SMA -23.1% | Tight SMA Bundle | Order block & FII/DII manual तपासा"
     }
   ]
 }
