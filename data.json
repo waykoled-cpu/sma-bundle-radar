@@ -1,24 +1,25 @@
 {
-  "updated_at": "2026-12-30 22:24 UTC",
+  "updated_at": "2026-12-31 20:09 UTC",
   "total_scanned": 2473,
-  "candidates": 427,
+  "candidates": 417,
   "matched": 37,
   "stocks": [
     {
       "symbol": "EPL",
       "yahoo_symbol": "EPL.NS",
-      "price": 214.9,
-      "corr_pct": -24.09,
-      "spread_pct": 10.67,
-      "dist_200_pct": 2.56,
-      "tech_score": 55,
+      "price": 222.99,
+      "corr_pct": -21.23,
+      "spread_pct": 10.84,
+      "dist_200_pct": 6.4,
+      "tech_score": 75,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
-        "200 SMA Reclaim"
+        "200 SMA Reclaim",
+        "Weekly Breakout"
       ],
-      "mcap_cr": 6897.0,
-      "pe": 17.5,
+      "mcap_cr": 7156.0,
+      "pe": 18.2,
       "roe_pct": 13.8,
       "debt_eq": 0.34,
       "sector": "Consumer Cyclical",
@@ -26,8 +27,8 @@
       "peers": [
         "SUPRAJIT",
         "APOLLOTYRE",
+        "BANARBEADS",
         "CANTABIL",
-        "CENTENKA",
         "COSMOFIRST"
       ],
       "rev_yoy_pct": 30.0,
@@ -56,148 +57,152 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 17.5 (वाजवी valuation)",
+          "title": "P/E 18.2 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
       "bad_points": [],
-      "score": 69.0,
-      "selection_reason": "Technical (55/100): Tight SMA Bundle, 200 SMA Reclaim + Fundamental (86/100): Strong Fundamental.",
-      "reason": "₹214.9 | ₹6897 Cr | Tech 55 / Fund 86 | Strong Fundamental"
+      "score": 80.0,
+      "selection_reason": "Technical (75/100): Tight SMA Bundle, 200 SMA Reclaim, Weekly Breakout + Fundamental (86/100): Strong Fundamental.",
+      "reason": "₹222.99 | ₹7156 Cr | Tech 75 / Fund 86 | Strong Fundamental"
     },
     {
-      "symbol": "JUBLINGREA",
-      "yahoo_symbol": "JUBLINGREA.NS",
-      "price": 610.5,
-      "corr_pct": -30.06,
-      "spread_pct": 11.99,
-      "dist_200_pct": 2.28,
+      "symbol": "IOC",
+      "yahoo_symbol": "IOC.NS",
+      "price": 147.3,
+      "corr_pct": -18.7,
+      "spread_pct": 11.92,
+      "dist_200_pct": 17.12,
+      "tech_score": 50,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": null,
+      "pe": 4.2,
+      "roe_pct": 22.6,
+      "debt_eq": 0.58,
+      "sector": "Energy",
+      "industry": "Oil & Gas Refining & Marketing",
+      "peers": [
+        "HINDPETRO"
+      ],
+      "rev_yoy_pct": 42.2,
+      "profit_yoy_pct": 173.6,
+      "profit_qoq_pct": 1412.8,
+      "ocf_status": "Unknown",
+      "fcf_status": "Unknown",
+      "debt_trend": "वाढतोय (+6.2%)",
+      "fundamental_score": 100,
+      "fundamental_verdict": "Strong Fundamental",
+      "good_points": [
+        {
+          "title": "Sales/Revenue YoY +42.2%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "Profit YoY +173.6%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "QoQ Profit वाढ +1412.8%",
+          "impact": "कमी"
+        },
+        {
+          "title": "Debt/Equity 0.58 (कमी कर्ज)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "ROE 22.6% (चांगली कार्यक्षमता)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "P/E 4.2 (वाजवी valuation)",
+          "impact": "कमी"
+        }
+      ],
+      "bad_points": [],
+      "score": 72.5,
+      "selection_reason": "Technical (50/100): Tight SMA Bundle, Weekly Breakout + Fundamental (100/100): Strong Fundamental.",
+      "reason": "₹147.3 | MCap N/A | Tech 50 / Fund 100 | Strong Fundamental"
+    },
+    {
+      "symbol": "ELGIEQUIP",
+      "yahoo_symbol": "ELGIEQUIP.NS",
+      "price": 529.8,
+      "corr_pct": -32.91,
+      "spread_pct": 10.82,
+      "dist_200_pct": -3.09,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 9631.0,
-      "pe": 27.6,
-      "roe_pct": 11.0,
-      "debt_eq": 0.27,
-      "sector": "Basic Materials",
-      "industry": "Specialty Chemicals",
-      "peers": [
-        "MANORG",
-        "JKPAPER",
-        "GREENLAM",
-        "DHARMAJ",
-        "FACT"
-      ],
-      "rev_yoy_pct": 24.4,
-      "profit_yoy_pct": 60.5,
-      "profit_qoq_pct": 5.3,
-      "ocf_status": "Unknown",
-      "fcf_status": "Unknown",
-      "debt_trend": "वाढतोय (+13.1%)",
-      "fundamental_score": 93,
-      "fundamental_verdict": "Strong Fundamental",
-      "good_points": [
-        {
-          "title": "Sales/Revenue YoY +24.4%",
-          "impact": "जास्त"
-        },
-        {
-          "title": "Profit YoY +60.5%",
-          "impact": "जास्त"
-        },
-        {
-          "title": "QoQ Profit वाढ +5.3%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Debt/Equity 0.27 (कमी कर्ज)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "P/E 27.6 (वाजवी valuation)",
-          "impact": "कमी"
-        }
-      ],
-      "bad_points": [],
-      "score": 66.6,
-      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (93/100): Strong Fundamental.",
-      "reason": "₹610.5 | ₹9631 Cr | Tech 45 / Fund 93 | Strong Fundamental"
-    },
-    {
-      "symbol": "HARSHA",
-      "yahoo_symbol": "HARSHA.NS",
-      "price": 510.65,
-      "corr_pct": -16.14,
-      "spread_pct": 11.46,
-      "dist_200_pct": 20.4,
-      "tech_score": 45,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle",
-        "High Volume"
-      ],
-      "mcap_cr": 4649.0,
-      "pe": 28.5,
-      "roe_pct": 11.7,
-      "debt_eq": 0.3,
+      "mcap_cr": 16701.0,
+      "pe": 36.8,
+      "roe_pct": 20.6,
+      "debt_eq": 0.2,
       "sector": "Industrials",
-      "industry": "Tools & Accessories",
+      "industry": "Specialty Industrial Machinery",
       "peers": [
+        "DBL",
+        "KSB",
         "ALLDIGI",
-        "GPPL",
         "HNDFDS",
-        "ISGEC",
         "VETO"
       ],
-      "rev_yoy_pct": 16.3,
-      "profit_yoy_pct": 23.5,
-      "profit_qoq_pct": 20.5,
+      "rev_yoy_pct": 17.2,
+      "profit_yoy_pct": 6.3,
+      "profit_qoq_pct": 24.2,
       "ocf_status": "Unknown",
       "fcf_status": "Unknown",
-      "debt_trend": "वाढतोय (+18.1%)",
-      "fundamental_score": 88,
+      "debt_trend": "कमी होतोय (-11.3%)",
+      "fundamental_score": 89,
       "fundamental_verdict": "Strong Fundamental",
       "good_points": [
         {
-          "title": "Sales/Revenue YoY +16.3%",
+          "title": "Sales/Revenue YoY +17.2%",
           "impact": "जास्त"
         },
         {
-          "title": "Profit YoY +23.5%",
-          "impact": "जास्त"
-        },
-        {
-          "title": "QoQ Profit वाढ +20.5%",
+          "title": "Profit वाढ +6.3%",
           "impact": "कमी"
         },
         {
-          "title": "Debt/Equity 0.3 (कमी कर्ज)",
+          "title": "QoQ Profit वाढ +24.2%",
+          "impact": "कमी"
+        },
+        {
+          "title": "Debt/Equity 0.2 (कमी कर्ज)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "ROE 20.6% (चांगली कार्यक्षमता)",
           "impact": "जास्त"
         }
       ],
       "bad_points": [],
-      "score": 64.4,
-      "selection_reason": "Technical (45/100): Tight SMA Bundle, High Volume + Fundamental (88/100): Strong Fundamental.",
-      "reason": "₹510.65 | ₹4649 Cr | Tech 45 / Fund 88 | Strong Fundamental"
+      "score": 64.8,
+      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (89/100): Strong Fundamental.",
+      "reason": "₹529.8 | ₹16701 Cr | Tech 45 / Fund 89 | Strong Fundamental"
     },
     {
       "symbol": "MIDHANI",
       "yahoo_symbol": "MIDHANI.NS",
-      "price": 375.9,
-      "corr_pct": -30.51,
-      "spread_pct": 9.23,
-      "dist_200_pct": 2.3,
+      "price": 382.25,
+      "corr_pct": -29.34,
+      "spread_pct": 9.31,
+      "dist_200_pct": 4.02,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 7042.0,
-      "pe": 47.0,
+      "mcap_cr": 7161.0,
+      "pe": 47.8,
       "roe_pct": 9.9,
       "debt_eq": 0.19,
       "sector": "Basic Materials",
@@ -238,15 +243,15 @@
       "bad_points": [],
       "score": 64.4,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (88/100): Strong Fundamental.",
-      "reason": "₹375.9 | ₹7042 Cr | Tech 45 / Fund 88 | Strong Fundamental"
+      "reason": "₹382.25 | ₹7161 Cr | Tech 45 / Fund 88 | Strong Fundamental"
     },
     {
       "symbol": "JKPAPER",
       "yahoo_symbol": "JKPAPER.NS",
-      "price": 358.9,
-      "corr_pct": -41.82,
-      "spread_pct": 5.69,
-      "dist_200_pct": -3.52,
+      "price": 356.7,
+      "corr_pct": -42.18,
+      "spread_pct": 5.67,
+      "dist_200_pct": -4.1,
       "tech_score": 60,
       "flag": "GENUINE_WATCH",
       "reasons": [
@@ -254,8 +259,8 @@
         "Near 200 SMA",
         "High Volume"
       ],
-      "mcap_cr": 6508.0,
-      "pe": 18.3,
+      "mcap_cr": 6468.0,
+      "pe": 18.2,
       "roe_pct": 6.1,
       "debt_eq": 0.43,
       "sector": "Basic Materials",
@@ -289,7 +294,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 18.3 (वाजवी valuation)",
+          "title": "P/E 18.2 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -305,22 +310,22 @@
       ],
       "score": 63.6,
       "selection_reason": "Technical (60/100): Tight SMA Bundle, Near 200 SMA, High Volume + Fundamental (68/100): Moderate / Watch.",
-      "reason": "₹358.9 | ₹6508 Cr | Tech 60 / Fund 68 | Moderate / Watch"
+      "reason": "₹356.7 | ₹6468 Cr | Tech 60 / Fund 68 | Moderate / Watch"
     },
     {
       "symbol": "GREENPLY",
       "yahoo_symbol": "GREENPLY.NS",
-      "price": 248.0,
-      "corr_pct": -39.6,
-      "spread_pct": 6.93,
-      "dist_200_pct": -5.29,
+      "price": 248.15,
+      "corr_pct": -39.56,
+      "spread_pct": 6.94,
+      "dist_200_pct": -5.23,
       "tech_score": 45,
       "flag": "TRAP_RISK",
       "reasons": [
         "Tight SMA Bundle",
         "High Volume"
       ],
-      "mcap_cr": 3098.0,
+      "mcap_cr": 3099.0,
       "pe": 24.7,
       "roe_pct": 13.8,
       "debt_eq": 0.66,
@@ -362,22 +367,22 @@
       "bad_points": [],
       "score": 63.0,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, High Volume + Fundamental (85/100): Strong Fundamental.",
-      "reason": "₹248.0 | ₹3098 Cr | Tech 45 / Fund 85 | Strong Fundamental"
+      "reason": "₹248.15 | ₹3099 Cr | Tech 45 / Fund 85 | Strong Fundamental"
     },
     {
       "symbol": "GARFIBRES",
       "yahoo_symbol": "GARFIBRES.NS",
-      "price": 696.1,
-      "corr_pct": -28.45,
+      "price": 696.75,
+      "corr_pct": -28.38,
       "spread_pct": 6.66,
-      "dist_200_pct": -3.16,
+      "dist_200_pct": -3.07,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 6797.0,
+      "mcap_cr": 6804.0,
       "pe": 29.0,
       "roe_pct": 17.5,
       "debt_eq": 0.04,
@@ -387,8 +392,8 @@
         "EPL",
         "SUPRAJIT",
         "APOLLOTYRE",
-        "CANTABIL",
-        "CENTENKA"
+        "BANARBEADS",
+        "CANTABIL"
       ],
       "rev_yoy_pct": 33.0,
       "profit_yoy_pct": 86.3,
@@ -424,23 +429,23 @@
       ],
       "score": 62.6,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (84/100): Strong Fundamental.",
-      "reason": "₹696.1 | ₹6797 Cr | Tech 45 / Fund 84 | Strong Fundamental"
+      "reason": "₹696.75 | ₹6804 Cr | Tech 45 / Fund 84 | Strong Fundamental"
     },
     {
       "symbol": "CAMS",
       "yahoo_symbol": "CAMS.NS",
-      "price": 683.5,
-      "corr_pct": -34.15,
-      "spread_pct": 8.95,
-      "dist_200_pct": 1.45,
+      "price": 699.1,
+      "corr_pct": -32.64,
+      "spread_pct": 8.96,
+      "dist_200_pct": 3.75,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 16995.0,
-      "pe": 33.3,
+      "mcap_cr": 17383.0,
+      "pe": 34.1,
       "roe_pct": 38.2,
       "debt_eq": 0.04,
       "sector": "Technology",
@@ -448,6 +453,7 @@
       "peers": [
         "DLINKINDIA",
         "RPSGVENT",
+        "SWELECTES",
         "AAATECH",
         "DATAMATICS"
       ],
@@ -484,23 +490,23 @@
       "bad_points": [],
       "score": 61.7,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (82/100): Strong Fundamental.",
-      "reason": "₹683.5 | ₹16995 Cr | Tech 45 / Fund 82 | Strong Fundamental"
+      "reason": "₹699.1 | ₹17383 Cr | Tech 45 / Fund 82 | Strong Fundamental"
     },
     {
       "symbol": "GODREJAGRO",
       "yahoo_symbol": "GODREJAGRO.NS",
-      "price": 591.55,
-      "corr_pct": -30.46,
+      "price": 591.95,
+      "corr_pct": -30.41,
       "spread_pct": 9.04,
-      "dist_200_pct": -0.81,
+      "dist_200_pct": -0.74,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 11382.0,
-      "pe": 24.2,
+      "mcap_cr": 11390.0,
+      "pe": 24.3,
       "roe_pct": 21.4,
       "debt_eq": 0.82,
       "sector": "Consumer Defensive",
@@ -508,8 +514,9 @@
       "peers": [
         "ADFFOODS",
         "CLSEL",
-        "EMAMILTD",
-        "ASPINWALL"
+        "MAGADSUGAR",
+        "GAEL",
+        "EMAMILTD"
       ],
       "rev_yoy_pct": 16.8,
       "profit_yoy_pct": 24.5,
@@ -533,7 +540,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 24.2 (वाजवी valuation)",
+          "title": "P/E 24.3 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -545,23 +552,23 @@
       ],
       "score": 61.2,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (81/100): Strong Fundamental.",
-      "reason": "₹591.55 | ₹11382 Cr | Tech 45 / Fund 81 | Strong Fundamental"
+      "reason": "₹591.95 | ₹11390 Cr | Tech 45 / Fund 81 | Strong Fundamental"
     },
     {
       "symbol": "SIRCA",
       "yahoo_symbol": "SIRCA.NS",
-      "price": 396.9,
-      "corr_pct": -26.0,
+      "price": 397.35,
+      "corr_pct": -25.92,
       "spread_pct": 11.86,
-      "dist_200_pct": 5.42,
+      "dist_200_pct": 5.54,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 2260.0,
-      "pe": 32.3,
+      "mcap_cr": 2262.0,
+      "pe": 32.4,
       "roe_pct": 14.7,
       "debt_eq": 0.06,
       "sector": "Basic Materials",
@@ -602,32 +609,32 @@
       "bad_points": [],
       "score": 61.2,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (81/100): Strong Fundamental.",
-      "reason": "₹396.9 | ₹2260 Cr | Tech 45 / Fund 81 | Strong Fundamental"
+      "reason": "₹397.35 | ₹2262 Cr | Tech 45 / Fund 81 | Strong Fundamental"
     },
     {
       "symbol": "HNDFDS",
       "yahoo_symbol": "HNDFDS.NS",
-      "price": 551.2,
-      "corr_pct": -19.7,
-      "spread_pct": 6.88,
-      "dist_200_pct": 1.41,
+      "price": 561.15,
+      "corr_pct": -18.25,
+      "spread_pct": 6.95,
+      "dist_200_pct": 3.24,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 6687.0,
-      "pe": 40.3,
+      "mcap_cr": 6807.0,
+      "pe": 41.0,
       "roe_pct": 14.6,
       "debt_eq": 0.97,
       "sector": "Industrials",
       "industry": "Conglomerates",
       "peers": [
+        "DBL",
+        "KSB",
         "ALLDIGI",
-        "GPPL",
-        "HARSHA",
-        "ISGEC",
+        "ELGIEQUIP",
         "VETO"
       ],
       "rev_yoy_pct": 21.9,
@@ -655,22 +662,22 @@
       "bad_points": [],
       "score": 60.8,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (80/100): Strong Fundamental.",
-      "reason": "₹551.2 | ₹6687 Cr | Tech 45 / Fund 80 | Strong Fundamental"
+      "reason": "₹561.15 | ₹6807 Cr | Tech 45 / Fund 80 | Strong Fundamental"
     },
     {
       "symbol": "SUPRAJIT",
       "yahoo_symbol": "SUPRAJIT.NS",
-      "price": 470.55,
-      "corr_pct": -25.18,
+      "price": 470.95,
+      "corr_pct": -25.11,
       "spread_pct": 8.59,
-      "dist_200_pct": 8.23,
+      "dist_200_pct": 8.33,
       "tech_score": 50,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Weekly Breakout"
       ],
-      "mcap_cr": 6455.0,
+      "mcap_cr": 6460.0,
       "pe": 34.5,
       "roe_pct": 13.1,
       "debt_eq": 0.63,
@@ -679,8 +686,8 @@
       "peers": [
         "EPL",
         "APOLLOTYRE",
+        "BANARBEADS",
         "CANTABIL",
-        "CENTENKA",
         "COSMOFIRST"
       ],
       "rev_yoy_pct": 20.6,
@@ -708,220 +715,28 @@
       "bad_points": [],
       "score": 60.4,
       "selection_reason": "Technical (50/100): Tight SMA Bundle, Weekly Breakout + Fundamental (73/100): Strong Fundamental.",
-      "reason": "₹470.55 | ₹6455 Cr | Tech 50 / Fund 73 | Strong Fundamental"
-    },
-    {
-      "symbol": "ADFFOODS",
-      "yahoo_symbol": "ADFFOODS.NS",
-      "price": 228.74,
-      "corr_pct": -34.73,
-      "spread_pct": 9.32,
-      "dist_200_pct": -0.01,
-      "tech_score": 45,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle",
-        "Near 200 SMA"
-      ],
-      "mcap_cr": 2513.0,
-      "pe": 27.6,
-      "roe_pct": 16.0,
-      "debt_eq": 0.12,
-      "sector": "Consumer Defensive",
-      "industry": "Packaged Foods",
-      "peers": [
-        "CLSEL",
-        "GODREJAGRO",
-        "EMAMILTD",
-        "ASPINWALL"
-      ],
-      "rev_yoy_pct": 23.6,
-      "profit_yoy_pct": -3.8,
-      "profit_qoq_pct": 46.6,
-      "ocf_status": "Unknown",
-      "fcf_status": "Unknown",
-      "debt_trend": "वाढतोय (+31.1%)",
-      "fundamental_score": 77,
-      "fundamental_verdict": "Strong Fundamental",
-      "good_points": [
-        {
-          "title": "Sales/Revenue YoY +23.6%",
-          "impact": "जास्त"
-        },
-        {
-          "title": "QoQ Profit वाढ +46.6%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Debt/Equity 0.12 (कमी कर्ज)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "ROE 16.0% (चांगली कार्यक्षमता)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "P/E 27.6 (वाजवी valuation)",
-          "impact": "कमी"
-        }
-      ],
-      "bad_points": [
-        {
-          "title": "Profit घट -3.8%",
-          "impact": "जास्त"
-        }
-      ],
-      "score": 59.4,
-      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (77/100): Strong Fundamental.",
-      "reason": "₹228.74 | ₹2513 Cr | Tech 45 / Fund 77 | Strong Fundamental"
-    },
-    {
-      "symbol": "GPPL",
-      "yahoo_symbol": "GPPL.NS",
-      "price": 157.58,
-      "corr_pct": -28.51,
-      "spread_pct": 11.0,
-      "dist_200_pct": 7.23,
-      "tech_score": 45,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle",
-        "Near 200 SMA"
-      ],
-      "mcap_cr": 7621.0,
-      "pe": 13.8,
-      "roe_pct": 22.7,
-      "debt_eq": 0.01,
-      "sector": "Industrials",
-      "industry": "Marine Shipping",
-      "peers": [
-        "ALLDIGI",
-        "HARSHA",
-        "HNDFDS",
-        "ISGEC",
-        "VETO"
-      ],
-      "rev_yoy_pct": 13.3,
-      "profit_yoy_pct": -4.8,
-      "profit_qoq_pct": 3.2,
-      "ocf_status": "Unknown",
-      "fcf_status": "Unknown",
-      "debt_trend": "कमी होतोय (-20.2%)",
-      "fundamental_score": 77,
-      "fundamental_verdict": "Strong Fundamental",
-      "good_points": [
-        {
-          "title": "Sales/Revenue YoY +13.3%",
-          "impact": "जास्त"
-        },
-        {
-          "title": "QoQ Profit वाढ +3.2%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Debt/Equity 0.01 (कमी कर्ज)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "ROE 22.7% (चांगली कार्यक्षमता)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "P/E 13.8 (वाजवी valuation)",
-          "impact": "कमी"
-        }
-      ],
-      "bad_points": [
-        {
-          "title": "Profit घट -4.8%",
-          "impact": "जास्त"
-        }
-      ],
-      "score": 59.4,
-      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (77/100): Strong Fundamental.",
-      "reason": "₹157.58 | ₹7621 Cr | Tech 45 / Fund 77 | Strong Fundamental"
-    },
-    {
-      "symbol": "ISGEC",
-      "yahoo_symbol": "ISGEC.NS",
-      "price": 991.8,
-      "corr_pct": -40.05,
-      "spread_pct": 5.91,
-      "dist_200_pct": 3.18,
-      "tech_score": 45,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle",
-        "Near 200 SMA"
-      ],
-      "mcap_cr": 7293.0,
-      "pe": 30.9,
-      "roe_pct": 7.3,
-      "debt_eq": 0.26,
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "peers": [
-        "ALLDIGI",
-        "GPPL",
-        "HARSHA",
-        "HNDFDS",
-        "VETO"
-      ],
-      "rev_yoy_pct": 9.4,
-      "profit_yoy_pct": 28.3,
-      "profit_qoq_pct": 530.3,
-      "ocf_status": "Unknown",
-      "fcf_status": "Unknown",
-      "debt_trend": "कमी होतोय (-19.7%)",
-      "fundamental_score": 75,
-      "fundamental_verdict": "Strong Fundamental",
-      "good_points": [
-        {
-          "title": "Revenue वाढ +9.4%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Profit YoY +28.3%",
-          "impact": "जास्त"
-        },
-        {
-          "title": "QoQ Profit वाढ +530.3%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Debt/Equity 0.26 (कमी कर्ज)",
-          "impact": "जास्त"
-        }
-      ],
-      "bad_points": [
-        {
-          "title": "ROE 7.3% (कमी)",
-          "impact": "कमी"
-        }
-      ],
-      "score": 58.5,
-      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (75/100): Strong Fundamental.",
-      "reason": "₹991.8 | ₹7293 Cr | Tech 45 / Fund 75 | Strong Fundamental"
+      "reason": "₹470.95 | ₹6460 Cr | Tech 50 / Fund 73 | Strong Fundamental"
     },
     {
       "symbol": "AARTIDRUGS",
       "yahoo_symbol": "AARTIDRUGS.NS",
-      "price": 514.7,
-      "corr_pct": -18.32,
-      "spread_pct": 11.78,
-      "dist_200_pct": 13.63,
+      "price": 507.35,
+      "corr_pct": -19.48,
+      "spread_pct": 11.73,
+      "dist_200_pct": 12.02,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle"
       ],
-      "mcap_cr": 4698.0,
-      "pe": 20.5,
+      "mcap_cr": 4631.0,
+      "pe": 20.2,
       "roe_pct": 14.5,
       "debt_eq": 0.37,
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - Specialty & Generic",
       "peers": [
+        "HEALTHX",
         "LINCOLN"
       ],
       "rev_yoy_pct": 26.6,
@@ -950,39 +765,39 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 20.5 (वाजवी valuation)",
+          "title": "P/E 20.2 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
       "bad_points": [],
       "score": 58.4,
       "selection_reason": "Technical (30/100): Tight SMA Bundle + Fundamental (93/100): Strong Fundamental.",
-      "reason": "₹514.7 | ₹4698 Cr | Tech 30 / Fund 93 | Strong Fundamental"
+      "reason": "₹507.35 | ₹4631 Cr | Tech 30 / Fund 93 | Strong Fundamental"
     },
     {
       "symbol": "BALMLAWRIE",
       "yahoo_symbol": "BALMLAWRIE.NS",
-      "price": 155.35,
-      "corr_pct": -45.57,
-      "spread_pct": 9.43,
-      "dist_200_pct": -13.63,
+      "price": 157.27,
+      "corr_pct": -44.89,
+      "spread_pct": 9.37,
+      "dist_200_pct": -12.57,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle"
       ],
-      "mcap_cr": 2657.0,
-      "pe": 8.7,
+      "mcap_cr": 2689.0,
+      "pe": 8.8,
       "roe_pct": 14.5,
       "debt_eq": 0.16,
       "sector": "Industrials",
       "industry": "Conglomerates",
       "peers": [
+        "DBL",
+        "KSB",
         "ALLDIGI",
-        "GPPL",
-        "HARSHA",
-        "HNDFDS",
-        "ISGEC"
+        "ELGIEQUIP",
+        "HNDFDS"
       ],
       "rev_yoy_pct": 26.0,
       "profit_yoy_pct": 40.2,
@@ -1010,90 +825,150 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 8.7 (वाजवी valuation)",
+          "title": "P/E 8.8 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
       "bad_points": [],
       "score": 58.4,
       "selection_reason": "Technical (30/100): Tight SMA Bundle + Fundamental (93/100): Strong Fundamental.",
-      "reason": "₹155.35 | ₹2657 Cr | Tech 30 / Fund 93 | Strong Fundamental"
+      "reason": "₹157.27 | ₹2689 Cr | Tech 30 / Fund 93 | Strong Fundamental"
     },
     {
-      "symbol": "ELGIEQUIP",
-      "yahoo_symbol": "ELGIEQUIP.NS",
-      "price": 510.35,
-      "corr_pct": -35.38,
-      "spread_pct": 10.67,
-      "dist_200_pct": -6.63,
-      "tech_score": 30,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle"
-      ],
-      "mcap_cr": 16088.0,
-      "pe": 35.4,
-      "roe_pct": 20.6,
-      "debt_eq": 0.2,
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "peers": [
-        "ALLDIGI",
-        "GPPL",
-        "HARSHA",
-        "HNDFDS",
-        "ISGEC"
-      ],
-      "rev_yoy_pct": 17.2,
-      "profit_yoy_pct": 6.3,
-      "profit_qoq_pct": 24.2,
-      "ocf_status": "Unknown",
-      "fcf_status": "Unknown",
-      "debt_trend": "कमी होतोय (-11.3%)",
-      "fundamental_score": 89,
-      "fundamental_verdict": "Strong Fundamental",
-      "good_points": [
-        {
-          "title": "Sales/Revenue YoY +17.2%",
-          "impact": "जास्त"
-        },
-        {
-          "title": "Profit वाढ +6.3%",
-          "impact": "कमी"
-        },
-        {
-          "title": "QoQ Profit वाढ +24.2%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Debt/Equity 0.2 (कमी कर्ज)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "ROE 20.6% (चांगली कार्यक्षमता)",
-          "impact": "जास्त"
-        }
-      ],
-      "bad_points": [],
-      "score": 56.6,
-      "selection_reason": "Technical (30/100): Tight SMA Bundle + Fundamental (89/100): Strong Fundamental.",
-      "reason": "₹510.35 | ₹16088 Cr | Tech 30 / Fund 89 | Strong Fundamental"
-    },
-    {
-      "symbol": "NUVOCO",
-      "yahoo_symbol": "NUVOCO.NS",
-      "price": 331.25,
-      "corr_pct": -30.63,
-      "spread_pct": 6.58,
-      "dist_200_pct": -4.78,
+      "symbol": "ADFFOODS",
+      "yahoo_symbol": "ADFFOODS.NS",
+      "price": 239.5,
+      "corr_pct": -31.66,
+      "spread_pct": 9.53,
+      "dist_200_pct": 4.67,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 11831.0,
-      "pe": 28.6,
+      "mcap_cr": 2631.0,
+      "pe": 28.9,
+      "roe_pct": 16.0,
+      "debt_eq": 0.12,
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "peers": [
+        "CLSEL",
+        "GODREJAGRO",
+        "MAGADSUGAR",
+        "GAEL",
+        "EMAMILTD"
+      ],
+      "rev_yoy_pct": 23.6,
+      "profit_yoy_pct": -3.8,
+      "profit_qoq_pct": 46.6,
+      "ocf_status": "Unknown",
+      "fcf_status": "Unknown",
+      "debt_trend": "वाढतोय (+31.1%)",
+      "fundamental_score": 72,
+      "fundamental_verdict": "Strong Fundamental",
+      "good_points": [
+        {
+          "title": "Sales/Revenue YoY +23.6%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "QoQ Profit वाढ +46.6%",
+          "impact": "कमी"
+        },
+        {
+          "title": "Debt/Equity 0.12 (कमी कर्ज)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "ROE 16.0% (चांगली कार्यक्षमता)",
+          "impact": "जास्त"
+        }
+      ],
+      "bad_points": [
+        {
+          "title": "Profit घट -3.8%",
+          "impact": "जास्त"
+        }
+      ],
+      "score": 57.2,
+      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (72/100): Strong Fundamental.",
+      "reason": "₹239.5 | ₹2631 Cr | Tech 45 / Fund 72 | Strong Fundamental"
+    },
+    {
+      "symbol": "KSB",
+      "yahoo_symbol": "KSB.NS",
+      "price": 638.8,
+      "corr_pct": -39.11,
+      "spread_pct": 9.54,
+      "dist_200_pct": -13.16,
+      "tech_score": 50,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": 11118.0,
+      "pe": 46.6,
+      "roe_pct": null,
+      "debt_eq": 0.0,
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "peers": [
+        "DBL",
+        "ALLDIGI",
+        "ELGIEQUIP",
+        "HNDFDS",
+        "VETO"
+      ],
+      "rev_yoy_pct": 19.0,
+      "profit_yoy_pct": -10.3,
+      "profit_qoq_pct": 5.9,
+      "ocf_status": "Unknown",
+      "fcf_status": "Unknown",
+      "debt_trend": "वाढतोय (+21.1%)",
+      "fundamental_score": 64,
+      "fundamental_verdict": "Moderate / Watch",
+      "good_points": [
+        {
+          "title": "Sales/Revenue YoY +19.0%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "QoQ Profit वाढ +5.9%",
+          "impact": "कमी"
+        },
+        {
+          "title": "Debt/Equity 0.0 (कमी कर्ज)",
+          "impact": "जास्त"
+        }
+      ],
+      "bad_points": [
+        {
+          "title": "Profit घट -10.3%",
+          "impact": "जास्त"
+        }
+      ],
+      "score": 56.3,
+      "selection_reason": "Technical (50/100): Tight SMA Bundle, Weekly Breakout + Fundamental (64/100): Moderate / Watch.",
+      "reason": "₹638.8 | ₹11118 Cr | Tech 50 / Fund 64 | Moderate / Watch"
+    },
+    {
+      "symbol": "NUVOCO",
+      "yahoo_symbol": "NUVOCO.NS",
+      "price": 335.4,
+      "corr_pct": -29.76,
+      "spread_pct": 6.56,
+      "dist_200_pct": -3.59,
+      "tech_score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": 11979.0,
+      "pe": 28.9,
       "roe_pct": 4.2,
       "debt_eq": 0.53,
       "sector": "Basic Materials",
@@ -1139,22 +1014,145 @@
       ],
       "score": 56.2,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (70/100): Strong Fundamental.",
-      "reason": "₹331.25 | ₹11831 Cr | Tech 45 / Fund 70 | Strong Fundamental"
+      "reason": "₹335.4 | ₹11979 Cr | Tech 45 / Fund 70 | Strong Fundamental"
+    },
+    {
+      "symbol": "CANFINHOME",
+      "yahoo_symbol": "CANFINHOME.NS",
+      "price": 735.75,
+      "corr_pct": -22.73,
+      "spread_pct": 7.14,
+      "dist_200_pct": -2.48,
+      "tech_score": 45,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Tight SMA Bundle",
+        "Near 200 SMA"
+      ],
+      "mcap_cr": 9797.0,
+      "pe": 8.5,
+      "roe_pct": 19.4,
+      "debt_eq": 6.09,
+      "sector": "Financial Services",
+      "industry": "Mortgage Finance",
+      "peers": [
+        "JMFINANCIL",
+        "MASKINVEST",
+        "BANDHANBNK",
+        "CREST",
+        "HDFCBANK"
+      ],
+      "rev_yoy_pct": 6.2,
+      "profit_yoy_pct": 9.2,
+      "profit_qoq_pct": 2.5,
+      "ocf_status": "Unknown",
+      "fcf_status": "Unknown",
+      "debt_trend": "स्थिर (+2.0%)",
+      "fundamental_score": 69,
+      "fundamental_verdict": "Moderate / Watch",
+      "good_points": [
+        {
+          "title": "Revenue वाढ +6.2%",
+          "impact": "कमी"
+        },
+        {
+          "title": "Profit वाढ +9.2%",
+          "impact": "कमी"
+        },
+        {
+          "title": "QoQ Profit वाढ +2.5%",
+          "impact": "कमी"
+        },
+        {
+          "title": "ROE 19.4% (चांगली कार्यक्षमता)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "P/E 8.5 (वाजवी valuation)",
+          "impact": "कमी"
+        }
+      ],
+      "bad_points": [
+        {
+          "title": "Debt/Equity 6.09 (जास्त कर्ज)",
+          "impact": "जास्त"
+        }
+      ],
+      "score": 55.8,
+      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (69/100): Moderate / Watch.",
+      "reason": "₹735.75 | ₹9797 Cr | Tech 45 / Fund 69 | Moderate / Watch"
+    },
+    {
+      "symbol": "ARVINDFASN",
+      "yahoo_symbol": "ARVINDFASN.NS",
+      "price": 327.6,
+      "corr_pct": -48.45,
+      "spread_pct": 17.52,
+      "dist_200_pct": -24.96,
+      "tech_score": 35,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "Weekly Breakout"
+      ],
+      "mcap_cr": 4381.0,
+      "pe": 33.2,
+      "roe_pct": 16.5,
+      "debt_eq": 1.32,
+      "sector": "Consumer Cyclical",
+      "industry": "Apparel Retail",
+      "peers": [
+        "EPL",
+        "SUPRAJIT",
+        "APOLLOTYRE",
+        "BANARBEADS",
+        "CANTABIL"
+      ],
+      "rev_yoy_pct": 10.0,
+      "profit_yoy_pct": 29.3,
+      "profit_qoq_pct": 389.9,
+      "ocf_status": "Unknown",
+      "fcf_status": "Unknown",
+      "debt_trend": "वाढतोय (+21.3%)",
+      "fundamental_score": 81,
+      "fundamental_verdict": "Strong Fundamental",
+      "good_points": [
+        {
+          "title": "Revenue वाढ +10.0%",
+          "impact": "कमी"
+        },
+        {
+          "title": "Profit YoY +29.3%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "QoQ Profit वाढ +389.9%",
+          "impact": "कमी"
+        },
+        {
+          "title": "ROE 16.5% (चांगली कार्यक्षमता)",
+          "impact": "जास्त"
+        }
+      ],
+      "bad_points": [],
+      "score": 55.7,
+      "selection_reason": "Technical (35/100): Forming Bundle, Weekly Breakout + Fundamental (81/100): Strong Fundamental.",
+      "reason": "₹327.6 | ₹4381 Cr | Tech 35 / Fund 81 | Strong Fundamental"
     },
     {
       "symbol": "DATAMATICS",
       "yahoo_symbol": "DATAMATICS.NS",
-      "price": 640.5,
-      "corr_pct": -42.13,
-      "spread_pct": 13.92,
-      "dist_200_pct": -2.87,
+      "price": 639.55,
+      "corr_pct": -42.22,
+      "spread_pct": 13.91,
+      "dist_200_pct": -3.01,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Forming Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 3786.0,
+      "mcap_cr": 3780.0,
       "pe": 16.7,
       "roe_pct": 14.6,
       "debt_eq": 0.19,
@@ -1164,6 +1162,7 @@
         "CAMS",
         "DLINKINDIA",
         "RPSGVENT",
+        "SWELECTES",
         "AAATECH"
       ],
       "rev_yoy_pct": 11.5,
@@ -1199,85 +1198,23 @@
       "bad_points": [],
       "score": 55.2,
       "selection_reason": "Technical (30/100): Forming Bundle, Near 200 SMA + Fundamental (86/100): Strong Fundamental.",
-      "reason": "₹640.5 | ₹3786 Cr | Tech 30 / Fund 86 | Strong Fundamental"
-    },
-    {
-      "symbol": "CANTABIL",
-      "yahoo_symbol": "CANTABIL.NS",
-      "price": 245.88,
-      "corr_pct": -25.67,
-      "spread_pct": 5.55,
-      "dist_200_pct": 2.88,
-      "tech_score": 45,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle",
-        "Near 200 SMA"
-      ],
-      "mcap_cr": 2056.0,
-      "pe": 21.1,
-      "roe_pct": 21.6,
-      "debt_eq": 0.8,
-      "sector": "Consumer Cyclical",
-      "industry": "Apparel Manufacturing",
-      "peers": [
-        "EPL",
-        "SUPRAJIT",
-        "APOLLOTYRE",
-        "CENTENKA",
-        "COSMOFIRST"
-      ],
-      "rev_yoy_pct": 8.9,
-      "profit_yoy_pct": 3.7,
-      "profit_qoq_pct": -56.8,
-      "ocf_status": "Unknown",
-      "fcf_status": "Unknown",
-      "debt_trend": "कमी होतोय (-26.8%)",
-      "fundamental_score": 67,
-      "fundamental_verdict": "Moderate / Watch",
-      "good_points": [
-        {
-          "title": "Revenue वाढ +8.9%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Profit वाढ +3.7%",
-          "impact": "कमी"
-        },
-        {
-          "title": "ROE 21.6% (चांगली कार्यक्षमता)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "P/E 21.1 (वाजवी valuation)",
-          "impact": "कमी"
-        }
-      ],
-      "bad_points": [
-        {
-          "title": "QoQ Profit घट -56.8%",
-          "impact": "कमी"
-        }
-      ],
-      "score": 54.9,
-      "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (67/100): Moderate / Watch.",
-      "reason": "₹245.88 | ₹2056 Cr | Tech 45 / Fund 67 | Moderate / Watch"
+      "reason": "₹639.55 | ₹3780 Cr | Tech 30 / Fund 86 | Strong Fundamental"
     },
     {
       "symbol": "EMAMILTD",
       "yahoo_symbol": "EMAMILTD.NS",
-      "price": 431.9,
-      "corr_pct": -47.14,
-      "spread_pct": 28.49,
-      "dist_200_pct": -13.37,
+      "price": 436.8,
+      "corr_pct": -46.54,
+      "spread_pct": 28.41,
+      "dist_200_pct": -12.39,
       "tech_score": 35,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Weekly Breakout",
         "High Volume"
       ],
-      "mcap_cr": 18537.0,
-      "pe": 25.3,
+      "mcap_cr": 18747.0,
+      "pe": 25.6,
       "roe_pct": 25.5,
       "debt_eq": 0.08,
       "sector": "Consumer Defensive",
@@ -1286,7 +1223,8 @@
         "ADFFOODS",
         "CLSEL",
         "GODREJAGRO",
-        "ASPINWALL"
+        "MAGADSUGAR",
+        "GAEL"
       ],
       "rev_yoy_pct": 36.2,
       "profit_yoy_pct": -2.9,
@@ -1314,7 +1252,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 25.3 (वाजवी valuation)",
+          "title": "P/E 25.6 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -1326,22 +1264,22 @@
       ],
       "score": 53.9,
       "selection_reason": "Technical (35/100): Weekly Breakout, High Volume + Fundamental (77/100): Strong Fundamental.",
-      "reason": "₹431.9 | ₹18537 Cr | Tech 35 / Fund 77 | Strong Fundamental"
+      "reason": "₹436.8 | ₹18747 Cr | Tech 35 / Fund 77 | Strong Fundamental"
     },
     {
       "symbol": "CREDITACC",
       "yahoo_symbol": "CREDITACC.NS",
-      "price": 864.5,
-      "corr_pct": -51.34,
-      "spread_pct": 10.04,
-      "dist_200_pct": -31.44,
+      "price": 879.6,
+      "corr_pct": -50.49,
+      "spread_pct": 9.99,
+      "dist_200_pct": -30.24,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle"
       ],
-      "mcap_cr": 13856.0,
-      "pe": 8.8,
+      "mcap_cr": 14098.0,
+      "pe": 8.9,
       "roe_pct": 19.7,
       "debt_eq": 2.83,
       "sector": "Financial Services",
@@ -1350,8 +1288,8 @@
         "JMFINANCIL",
         "MASKINVEST",
         "BANDHANBNK",
-        "HDFCBANK",
-        "LICHSGFIN"
+        "CANFINHOME",
+        "CREST"
       ],
       "rev_yoy_pct": 108.9,
       "profit_yoy_pct": 297.4,
@@ -1379,7 +1317,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 8.8 (वाजवी valuation)",
+          "title": "P/E 8.9 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -1391,23 +1329,23 @@
       ],
       "score": 53.9,
       "selection_reason": "Technical (30/100): Tight SMA Bundle + Fundamental (83/100): Strong Fundamental.",
-      "reason": "₹864.5 | ₹13856 Cr | Tech 30 / Fund 83 | Strong Fundamental"
+      "reason": "₹879.6 | ₹14098 Cr | Tech 30 / Fund 83 | Strong Fundamental"
     },
     {
       "symbol": "CARYSIL",
       "yahoo_symbol": "CARYSIL.NS",
-      "price": 819.0,
-      "corr_pct": -35.9,
-      "spread_pct": 18.94,
-      "dist_200_pct": -1.45,
+      "price": 828.2,
+      "corr_pct": -35.17,
+      "spread_pct": 18.99,
+      "dist_200_pct": -0.35,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Forming Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 2329.0,
-      "pe": 21.6,
+      "mcap_cr": 2356.0,
+      "pe": 21.8,
       "roe_pct": 17.7,
       "debt_eq": 0.4,
       "sector": "Consumer Cyclical",
@@ -1416,8 +1354,8 @@
         "EPL",
         "SUPRAJIT",
         "APOLLOTYRE",
-        "CANTABIL",
-        "CENTENKA"
+        "BANARBEADS",
+        "CANTABIL"
       ],
       "rev_yoy_pct": 14.6,
       "profit_yoy_pct": 4.3,
@@ -1445,7 +1383,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 21.6 (वाजवी valuation)",
+          "title": "P/E 21.8 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -1457,30 +1395,92 @@
       ],
       "score": 53.4,
       "selection_reason": "Technical (30/100): Forming Bundle, Near 200 SMA + Fundamental (82/100): Strong Fundamental.",
-      "reason": "₹819.0 | ₹2329 Cr | Tech 30 / Fund 82 | Strong Fundamental"
+      "reason": "₹828.2 | ₹2356 Cr | Tech 30 / Fund 82 | Strong Fundamental"
+    },
+    {
+      "symbol": "DBL",
+      "yahoo_symbol": "DBL.NS",
+      "price": 392.5,
+      "corr_pct": -32.82,
+      "spread_pct": 12.79,
+      "dist_200_pct": -5.28,
+      "tech_score": 50,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "Weekly Breakout",
+        "High Volume"
+      ],
+      "mcap_cr": 6376.0,
+      "pe": 5.6,
+      "roe_pct": 17.2,
+      "debt_eq": 1.35,
+      "sector": "Industrials",
+      "industry": "Engineering & Construction",
+      "peers": [
+        "KSB",
+        "ALLDIGI",
+        "ELGIEQUIP",
+        "HNDFDS",
+        "VETO"
+      ],
+      "rev_yoy_pct": 16.8,
+      "profit_yoy_pct": -57.4,
+      "profit_qoq_pct": -12.5,
+      "ocf_status": "Unknown",
+      "fcf_status": "Unknown",
+      "debt_trend": "वाढतोय (+20.6%)",
+      "fundamental_score": 57,
+      "fundamental_verdict": "Moderate / Watch",
+      "good_points": [
+        {
+          "title": "Sales/Revenue YoY +16.8%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "ROE 17.2% (चांगली कार्यक्षमता)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "P/E 5.6 (वाजवी valuation)",
+          "impact": "कमी"
+        }
+      ],
+      "bad_points": [
+        {
+          "title": "Profit घट -57.4%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "QoQ Profit घट -12.5%",
+          "impact": "कमी"
+        }
+      ],
+      "score": 53.2,
+      "selection_reason": "Technical (50/100): Forming Bundle, Weekly Breakout, High Volume + Fundamental (57/100): Moderate / Watch.",
+      "reason": "₹392.5 | ₹6376 Cr | Tech 50 / Fund 57 | Moderate / Watch"
     },
     {
       "symbol": "ARVSMART",
       "yahoo_symbol": "ARVSMART.NS",
-      "price": 645.95,
-      "corr_pct": -36.15,
-      "spread_pct": 6.42,
-      "dist_200_pct": 10.24,
+      "price": 650.35,
+      "corr_pct": -35.71,
+      "spread_pct": 6.46,
+      "dist_200_pct": 10.99,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle"
       ],
-      "mcap_cr": 2966.0,
-      "pe": 15.6,
+      "mcap_cr": 2986.0,
+      "pe": 15.7,
       "roe_pct": 23.5,
       "debt_eq": 1.16,
       "sector": "Real Estate",
       "industry": "Real Estate - Development",
       "peers": [
         "ALEMBICLTD",
-        "ELDEHSG",
-        "DLF"
+        "ELDEHSG"
       ],
       "rev_yoy_pct": 12.0,
       "profit_yoy_pct": 26.2,
@@ -1504,7 +1504,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 15.6 (वाजवी valuation)",
+          "title": "P/E 15.7 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -1516,23 +1516,23 @@
       ],
       "score": 53.0,
       "selection_reason": "Technical (30/100): Tight SMA Bundle + Fundamental (81/100): Strong Fundamental.",
-      "reason": "₹645.95 | ₹2966 Cr | Tech 30 / Fund 81 | Strong Fundamental"
+      "reason": "₹650.35 | ₹2986 Cr | Tech 30 / Fund 81 | Strong Fundamental"
     },
     {
       "symbol": "BEPL",
       "yahoo_symbol": "BEPL.NS",
-      "price": 99.13,
-      "corr_pct": -39.16,
-      "spread_pct": 16.61,
-      "dist_200_pct": 0.3,
+      "price": 101.49,
+      "corr_pct": -37.71,
+      "spread_pct": 16.71,
+      "dist_200_pct": 2.67,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Forming Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 2467.0,
-      "pe": 11.1,
+      "mcap_cr": 2526.0,
+      "pe": 11.4,
       "roe_pct": 20.2,
       "debt_eq": null,
       "sector": "Basic Materials",
@@ -1566,7 +1566,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 11.1 (वाजवी valuation)",
+          "title": "P/E 11.4 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -1578,22 +1578,22 @@
       ],
       "score": 53.0,
       "selection_reason": "Technical (30/100): Forming Bundle, Near 200 SMA + Fundamental (81/100): Strong Fundamental.",
-      "reason": "₹99.13 | ₹2467 Cr | Tech 30 / Fund 81 | Strong Fundamental"
+      "reason": "₹101.49 | ₹2526 Cr | Tech 30 / Fund 81 | Strong Fundamental"
     },
     {
       "symbol": "CENTURYPLY",
       "yahoo_symbol": "CENTURYPLY.NS",
-      "price": 580.35,
-      "corr_pct": -37.77,
-      "spread_pct": 10.78,
-      "dist_200_pct": -18.71,
+      "price": 576.85,
+      "corr_pct": -38.14,
+      "spread_pct": 10.8,
+      "dist_200_pct": -19.19,
       "tech_score": 30,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle"
       ],
-      "mcap_cr": 12894.0,
-      "pe": 40.0,
+      "mcap_cr": 12816.0,
+      "pe": 39.7,
       "roe_pct": 12.6,
       "debt_eq": 0.75,
       "sector": "Basic Materials",
@@ -1630,22 +1630,22 @@
       "bad_points": [],
       "score": 52.5,
       "selection_reason": "Technical (30/100): Tight SMA Bundle + Fundamental (80/100): Strong Fundamental.",
-      "reason": "₹580.35 | ₹12894 Cr | Tech 30 / Fund 80 | Strong Fundamental"
+      "reason": "₹576.85 | ₹12816 Cr | Tech 30 / Fund 80 | Strong Fundamental"
     },
     {
       "symbol": "ALEMBICLTD",
       "yahoo_symbol": "ALEMBICLTD.NS",
-      "price": 100.65,
-      "corr_pct": -37.53,
-      "spread_pct": 10.21,
-      "dist_200_pct": 5.66,
+      "price": 100.3,
+      "corr_pct": -37.75,
+      "spread_pct": 10.2,
+      "dist_200_pct": 5.29,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 2585.0,
+      "mcap_cr": 2576.0,
       "pe": 7.3,
       "roe_pct": 13.6,
       "debt_eq": null,
@@ -1653,8 +1653,7 @@
       "industry": "Real Estate - Development",
       "peers": [
         "ELDEHSG",
-        "ARVSMART",
-        "DLF"
+        "ARVSMART"
       ],
       "rev_yoy_pct": -45.8,
       "profit_yoy_pct": 26.8,
@@ -1686,15 +1685,15 @@
       ],
       "score": 52.2,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (61/100): Moderate / Watch.",
-      "reason": "₹100.65 | ₹2585 Cr | Tech 45 / Fund 61 | Moderate / Watch"
+      "reason": "₹100.3 | ₹2576 Cr | Tech 45 / Fund 61 | Moderate / Watch"
     },
     {
       "symbol": "JMFINANCIL",
       "yahoo_symbol": "JMFINANCIL.NS",
-      "price": 110.62,
-      "corr_pct": -42.39,
+      "price": 111.41,
+      "corr_pct": -41.98,
       "spread_pct": 18.54,
-      "dist_200_pct": 2.68,
+      "dist_200_pct": 3.41,
       "tech_score": 60,
       "flag": "GENUINE_WATCH",
       "reasons": [
@@ -1702,8 +1701,8 @@
         "200 SMA Reclaim",
         "Weekly Breakout"
       ],
-      "mcap_cr": 10586.0,
-      "pe": 10.5,
+      "mcap_cr": 10662.0,
+      "pe": 10.6,
       "roe_pct": 9.6,
       "debt_eq": 0.99,
       "sector": "Financial Services",
@@ -1711,9 +1710,9 @@
       "peers": [
         "MASKINVEST",
         "BANDHANBNK",
-        "HDFCBANK",
-        "LICHSGFIN",
-        "LICI"
+        "CANFINHOME",
+        "CREST",
+        "HDFCBANK"
       ],
       "rev_yoy_pct": 1.9,
       "profit_yoy_pct": -11.3,
@@ -1729,7 +1728,7 @@
           "impact": "कमी"
         },
         {
-          "title": "P/E 10.5 (वाजवी valuation)",
+          "title": "P/E 10.6 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -1745,23 +1744,23 @@
       ],
       "score": 51.9,
       "selection_reason": "Technical (60/100): Forming Bundle, 200 SMA Reclaim, Weekly Breakout + Fundamental (42/100): Weak / Risky.",
-      "reason": "₹110.62 | ₹10586 Cr | Tech 60 / Fund 42 | Weak / Risky"
+      "reason": "₹111.41 | ₹10662 Cr | Tech 60 / Fund 42 | Weak / Risky"
     },
     {
       "symbol": "JSWDULUX",
       "yahoo_symbol": "JSWDULUX.NS",
-      "price": 246.65,
-      "corr_pct": -42.49,
-      "spread_pct": 8.65,
-      "dist_200_pct": -13.15,
+      "price": 244.55,
+      "corr_pct": -42.98,
+      "spread_pct": 8.64,
+      "dist_200_pct": -13.89,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "High Volume"
       ],
-      "mcap_cr": 11233.0,
-      "pe": 32.0,
+      "mcap_cr": 11137.0,
+      "pe": 31.7,
       "roe_pct": 15.3,
       "debt_eq": 0.04,
       "sector": "Basic Materials",
@@ -1807,22 +1806,88 @@
       ],
       "score": 51.8,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, High Volume + Fundamental (60/100): Moderate / Watch.",
-      "reason": "₹246.65 | ₹11233 Cr | Tech 45 / Fund 60 | Moderate / Watch"
+      "reason": "₹244.55 | ₹11137 Cr | Tech 45 / Fund 60 | Moderate / Watch"
+    },
+    {
+      "symbol": "GAEL",
+      "yahoo_symbol": "GAEL.NS",
+      "price": 140.98,
+      "corr_pct": -32.61,
+      "spread_pct": 15.78,
+      "dist_200_pct": 1.73,
+      "tech_score": 40,
+      "flag": "GENUINE_WATCH",
+      "reasons": [
+        "Forming Bundle",
+        "200 SMA Reclaim"
+      ],
+      "mcap_cr": 6466.0,
+      "pe": 12.7,
+      "roe_pct": 15.3,
+      "debt_eq": 0.13,
+      "sector": "Consumer Defensive",
+      "industry": "Packaged Foods",
+      "peers": [
+        "ADFFOODS",
+        "CLSEL",
+        "GODREJAGRO",
+        "MAGADSUGAR",
+        "EMAMILTD"
+      ],
+      "rev_yoy_pct": -2.4,
+      "profit_yoy_pct": 245.8,
+      "profit_qoq_pct": -25.4,
+      "ocf_status": "Unknown",
+      "fcf_status": "Unknown",
+      "debt_trend": "वाढतोय (+7.2%)",
+      "fundamental_score": 65,
+      "fundamental_verdict": "Moderate / Watch",
+      "good_points": [
+        {
+          "title": "Profit YoY +245.8%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "Debt/Equity 0.13 (कमी कर्ज)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "ROE 15.3% (चांगली कार्यक्षमता)",
+          "impact": "जास्त"
+        },
+        {
+          "title": "P/E 12.7 (वाजवी valuation)",
+          "impact": "कमी"
+        }
+      ],
+      "bad_points": [
+        {
+          "title": "Revenue घट -2.4%",
+          "impact": "जास्त"
+        },
+        {
+          "title": "QoQ Profit घट -25.4%",
+          "impact": "कमी"
+        }
+      ],
+      "score": 51.2,
+      "selection_reason": "Technical (40/100): Forming Bundle, 200 SMA Reclaim + Fundamental (65/100): Moderate / Watch.",
+      "reason": "₹140.98 | ₹6466 Cr | Tech 40 / Fund 65 | Moderate / Watch"
     },
     {
       "symbol": "RELIGARE",
       "yahoo_symbol": "RELIGARE.NS",
-      "price": 230.24,
-      "corr_pct": -28.05,
-      "spread_pct": 3.1,
-      "dist_200_pct": -0.41,
+      "price": 231.63,
+      "corr_pct": -27.62,
+      "spread_pct": 3.07,
+      "dist_200_pct": 0.19,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 8272.0,
+      "mcap_cr": 8322.0,
       "pe": null,
       "roe_pct": -3.2,
       "debt_eq": 0.25,
@@ -1832,8 +1897,8 @@
         "JMFINANCIL",
         "MASKINVEST",
         "BANDHANBNK",
-        "HDFCBANK",
-        "LICHSGFIN"
+        "CANFINHOME",
+        "CREST"
       ],
       "rev_yoy_pct": 15.3,
       "profit_yoy_pct": null,
@@ -1865,30 +1930,29 @@
       ],
       "score": 50.9,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (58/100): Moderate / Watch.",
-      "reason": "₹230.24 | ₹8272 Cr | Tech 45 / Fund 58 | Moderate / Watch"
+      "reason": "₹231.63 | ₹8322 Cr | Tech 45 / Fund 58 | Moderate / Watch"
     },
     {
       "symbol": "PTC",
       "yahoo_symbol": "PTC.NS",
-      "price": 129.52,
-      "corr_pct": -34.06,
-      "spread_pct": 10.2,
-      "dist_200_pct": -3.97,
+      "price": 130.41,
+      "corr_pct": -33.61,
+      "spread_pct": 10.21,
+      "dist_200_pct": -3.32,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 3834.0,
-      "pe": 8.3,
+      "mcap_cr": 3860.0,
+      "pe": 8.4,
       "roe_pct": 7.8,
       "debt_eq": 0.22,
       "sector": "Utilities",
       "industry": "Utilities - Independent Power Producers",
       "peers": [
         "POWERGRID",
-        "TATAPOWER",
         "JSWENERGY"
       ],
       "rev_yoy_pct": 6.5,
@@ -1913,7 +1977,7 @@
           "impact": "जास्त"
         },
         {
-          "title": "P/E 8.3 (वाजवी valuation)",
+          "title": "P/E 8.4 (वाजवी valuation)",
           "impact": "कमी"
         }
       ],
@@ -1929,23 +1993,23 @@
       ],
       "score": 50.0,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (56/100): Moderate / Watch.",
-      "reason": "₹129.52 | ₹3834 Cr | Tech 45 / Fund 56 | Moderate / Watch"
+      "reason": "₹130.41 | ₹3860 Cr | Tech 45 / Fund 56 | Moderate / Watch"
     },
     {
       "symbol": "VMART",
       "yahoo_symbol": "VMART.NS",
-      "price": 749.85,
-      "corr_pct": -33.55,
-      "spread_pct": 11.81,
-      "dist_200_pct": 7.32,
+      "price": 753.85,
+      "corr_pct": -33.2,
+      "spread_pct": 11.84,
+      "dist_200_pct": 7.89,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 5968.0,
-      "pe": 45.8,
+      "mcap_cr": 5999.0,
+      "pe": 46.0,
       "roe_pct": 14.3,
       "debt_eq": 1.09,
       "sector": "Consumer Cyclical",
@@ -1954,8 +2018,8 @@
         "EPL",
         "SUPRAJIT",
         "APOLLOTYRE",
-        "CANTABIL",
-        "CENTENKA"
+        "BANARBEADS",
+        "CANTABIL"
       ],
       "rev_yoy_pct": 18.1,
       "profit_yoy_pct": null,
@@ -1979,87 +2043,22 @@
       ],
       "score": 50.0,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (56/100): Moderate / Watch.",
-      "reason": "₹749.85 | ₹5968 Cr | Tech 45 / Fund 56 | Moderate / Watch"
-    },
-    {
-      "symbol": "CANFINHOME",
-      "yahoo_symbol": "CANFINHOME.NS",
-      "price": 715.9,
-      "corr_pct": -24.81,
-      "spread_pct": 7.23,
-      "dist_200_pct": -5.09,
-      "tech_score": 30,
-      "flag": "GENUINE_WATCH",
-      "reasons": [
-        "Tight SMA Bundle"
-      ],
-      "mcap_cr": 9533.0,
-      "pe": 8.3,
-      "roe_pct": 19.4,
-      "debt_eq": 6.09,
-      "sector": "Financial Services",
-      "industry": "Mortgage Finance",
-      "peers": [
-        "JMFINANCIL",
-        "MASKINVEST",
-        "BANDHANBNK",
-        "HDFCBANK",
-        "LICHSGFIN"
-      ],
-      "rev_yoy_pct": 6.2,
-      "profit_yoy_pct": 9.2,
-      "profit_qoq_pct": 2.5,
-      "ocf_status": "Unknown",
-      "fcf_status": "Unknown",
-      "debt_trend": "स्थिर (+2.0%)",
-      "fundamental_score": 69,
-      "fundamental_verdict": "Moderate / Watch",
-      "good_points": [
-        {
-          "title": "Revenue वाढ +6.2%",
-          "impact": "कमी"
-        },
-        {
-          "title": "Profit वाढ +9.2%",
-          "impact": "कमी"
-        },
-        {
-          "title": "QoQ Profit वाढ +2.5%",
-          "impact": "कमी"
-        },
-        {
-          "title": "ROE 19.4% (चांगली कार्यक्षमता)",
-          "impact": "जास्त"
-        },
-        {
-          "title": "P/E 8.3 (वाजवी valuation)",
-          "impact": "कमी"
-        }
-      ],
-      "bad_points": [
-        {
-          "title": "Debt/Equity 6.09 (जास्त कर्ज)",
-          "impact": "जास्त"
-        }
-      ],
-      "score": 47.5,
-      "selection_reason": "Technical (30/100): Tight SMA Bundle + Fundamental (69/100): Moderate / Watch.",
-      "reason": "₹715.9 | ₹9533 Cr | Tech 30 / Fund 69 | Moderate / Watch"
+      "reason": "₹753.85 | ₹5999 Cr | Tech 45 / Fund 56 | Moderate / Watch"
     },
     {
       "symbol": "JINDALPOLY",
       "yahoo_symbol": "JINDALPOLY.NS",
-      "price": 619.7,
-      "corr_pct": -45.58,
-      "spread_pct": 5.52,
-      "dist_200_pct": -4.63,
+      "price": 621.0,
+      "corr_pct": -45.46,
+      "spread_pct": 5.53,
+      "dist_200_pct": -4.44,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 2713.0,
+      "mcap_cr": 2719.0,
       "pe": null,
       "roe_pct": -30.3,
       "debt_eq": 1.21,
@@ -2069,8 +2068,8 @@
         "EPL",
         "SUPRAJIT",
         "APOLLOTYRE",
-        "CANTABIL",
-        "CENTENKA"
+        "BANARBEADS",
+        "CANTABIL"
       ],
       "rev_yoy_pct": 79.8,
       "profit_yoy_pct": null,
@@ -2098,23 +2097,23 @@
       ],
       "score": 47.2,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (50/100): Moderate / Watch.",
-      "reason": "₹619.7 | ₹2713 Cr | Tech 45 / Fund 50 | Moderate / Watch"
+      "reason": "₹621.0 | ₹2719 Cr | Tech 45 / Fund 50 | Moderate / Watch"
     },
     {
       "symbol": "GREENLAM",
       "yahoo_symbol": "GREENLAM.NS",
-      "price": 230.32,
-      "corr_pct": -30.0,
-      "spread_pct": 8.32,
-      "dist_200_pct": -5.49,
+      "price": 231.17,
+      "corr_pct": -29.74,
+      "spread_pct": 8.31,
+      "dist_200_pct": -5.14,
       "tech_score": 50,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Weekly Breakout"
       ],
-      "mcap_cr": 5877.0,
-      "pe": 68.5,
+      "mcap_cr": 5898.0,
+      "pe": 68.8,
       "roe_pct": 7.3,
       "debt_eq": 0.9,
       "sector": "Basic Materials",
@@ -2154,29 +2153,29 @@
           "impact": "कमी"
         },
         {
-          "title": "P/E 68.5 (महाग valuation)",
+          "title": "P/E 68.8 (महाग valuation)",
           "impact": "कमी"
         }
       ],
       "score": 44.2,
       "selection_reason": "Technical (50/100): Tight SMA Bundle, Weekly Breakout + Fundamental (37/100): Weak / Risky.",
-      "reason": "₹230.32 | ₹5877 Cr | Tech 50 / Fund 37 | Weak / Risky"
+      "reason": "₹231.17 | ₹5898 Cr | Tech 50 / Fund 37 | Weak / Risky"
     },
     {
       "symbol": "RPSGVENT",
       "yahoo_symbol": "RPSGVENT.NS",
-      "price": 832.25,
-      "corr_pct": -38.81,
-      "spread_pct": 8.29,
-      "dist_200_pct": 6.26,
+      "price": 824.05,
+      "corr_pct": -39.41,
+      "spread_pct": 8.24,
+      "dist_200_pct": 5.22,
       "tech_score": 45,
       "flag": "GENUINE_WATCH",
       "reasons": [
         "Tight SMA Bundle",
         "Near 200 SMA"
       ],
-      "mcap_cr": 2754.0,
-      "pe": 261.7,
+      "mcap_cr": 2726.0,
+      "pe": 259.1,
       "roe_pct": 3.3,
       "debt_eq": 1.91,
       "sector": "Technology",
@@ -2184,6 +2183,7 @@
       "peers": [
         "CAMS",
         "DLINKINDIA",
+        "SWELECTES",
         "AAATECH",
         "DATAMATICS"
       ],
@@ -2215,13 +2215,13 @@
           "impact": "कमी"
         },
         {
-          "title": "P/E 261.7 (महाग valuation)",
+          "title": "P/E 259.1 (महाग valuation)",
           "impact": "कमी"
         }
       ],
       "score": 40.1,
       "selection_reason": "Technical (45/100): Tight SMA Bundle, Near 200 SMA + Fundamental (34/100): Weak / Risky.",
-      "reason": "₹832.25 | ₹2754 Cr | Tech 45 / Fund 34 | Weak / Risky"
+      "reason": "₹824.05 | ₹2726 Cr | Tech 45 / Fund 34 | Weak / Risky"
     }
   ]
 }
